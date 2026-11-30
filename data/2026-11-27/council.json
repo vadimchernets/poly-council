@@ -2,14 +2,14 @@
   "schema": 1,
   "kind": "council",
   "lang": "en",
-  "generated_at": "2026-11-29T09:56:55Z",
+  "generated_at": "2026-11-30T09:50:03Z",
   "issue": "2026-11-27",
   "run_id": "2026-11-27-am",
   "tz": "America/New_York",
-  "next_at": "2026-11-29T22:15:00Z",
+  "next_at": "2026-11-30T11:40:00Z",
   "next_issue": {
-    "kind": "radar",
-    "label": "the Sunday issue: the week’s radar"
+    "kind": "weekday",
+    "label": "the weekday issue: 12 markets"
   },
   "status": "scored",
   "pinned": true,
@@ -142,7 +142,7 @@
   ],
   "free_asset": "US10Y",
   "quotes": {
-    "as_of": "2026-11-29T09:56:34Z",
+    "as_of": "2026-11-30T09:49:40Z",
     "delay_min": 15,
     "source": "yahoo|kraken",
     "live_url": "https://polyhelper-trends-votes.vadymchernets.workers.dev/quotes"
@@ -1483,7 +1483,7 @@
         "price": 26726.389,
         "chg_day_pct": 2.609,
         "chg_since_seal_pct": 2.609,
-        "at": "2026-11-27T19:15:59Z",
+        "at": "2026-11-27T19:16:00Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -4064,7 +4064,7 @@
         "price": 9186.706,
         "chg_day_pct": 4.693,
         "chg_since_seal_pct": 4.693,
-        "at": "2026-11-27T19:15:59Z",
+        "at": "2026-11-27T19:16:00Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -6635,10 +6635,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 104.035,
-        "chg_day_pct": 0.02,
-        "chg_since_seal_pct": 0.216,
-        "at": "2026-11-27T21:59:59Z",
+        "price": 104.205,
+        "chg_day_pct": 0.184,
+        "chg_since_seal_pct": 0.38,
+        "at": "2026-11-30T09:39:38Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -7933,10 +7933,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 23.81,
-        "chg_day_pct": -11.157,
-        "chg_since_seal_pct": -4.76,
-        "at": "2026-11-27T21:15:00Z",
+        "price": 23.57,
+        "chg_day_pct": -1.008,
+        "chg_since_seal_pct": -5.72,
+        "at": "2026-11-30T09:34:31Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -9227,10 +9227,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 3668.5,
-        "chg_day_pct": 2.915,
-        "chg_since_seal_pct": -1.004,
-        "at": "2026-11-27T19:44:58Z",
+        "price": 3682.8,
+        "chg_day_pct": 0.39,
+        "chg_since_seal_pct": -0.618,
+        "at": "2026-11-30T09:39:24Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -10538,10 +10538,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 83.08,
-        "chg_day_pct": -0.717,
-        "chg_since_seal_pct": -2.796,
-        "at": "2026-11-27T19:44:59Z",
+        "price": 84.38,
+        "chg_day_pct": 1.565,
+        "chg_since_seal_pct": -1.275,
+        "at": "2026-11-30T09:39:39Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -11825,10 +11825,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 90.84,
-        "chg_day_pct": 0.221,
-        "chg_since_seal_pct": -1.368,
-        "at": "2026-11-27T19:44:58Z",
+        "price": 92.2,
+        "chg_day_pct": 1.497,
+        "chg_since_seal_pct": 0.109,
+        "at": "2026-11-30T09:39:38Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -13113,10 +13113,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 5.6005,
-        "chg_day_pct": 3.302,
-        "chg_since_seal_pct": -1.313,
-        "at": "2026-11-27T19:44:55Z",
+        "price": 5.591,
+        "chg_day_pct": -0.17,
+        "chg_since_seal_pct": -1.48,
+        "at": "2026-11-30T09:39:31Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -14405,10 +14405,10 @@
         "source": "kraken"
       },
       "now": {
-        "price": 58547.4,
-        "chg_day_pct": -1.667,
-        "chg_since_seal_pct": -5.113,
-        "at": "2026-11-29T09:56:34Z",
+        "price": 59275.9,
+        "chg_day_pct": 1.16,
+        "chg_since_seal_pct": -3.933,
+        "at": "2026-11-30T09:49:40Z",
         "stale": false,
         "source": "kraken",
         "delay_min": 0
