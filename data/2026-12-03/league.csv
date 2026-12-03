@@ -1,0 +1,15 @@
+date,model,country,resolved_n,direction_hit_pct,brier,consensus_brier,stars,ranked
+2026-12-03,Z.ai,CN,289,59.5,0.242,,,true
+2026-12-03,Qwen,CN,243,57.6,0.2534,,,true
+2026-12-03,Step 5 Preview,CN,275,57.1,0.2451,,,true
+2026-12-03,Grok,US,343,56.6,0.2425,,,true
+2026-12-03,Claude,US,309,55.7,0.247,,,true
+2026-12-03,Meta AI,US,298,55.7,0.2448,,,true
+2026-12-03,ChatGPT,US,326,53.4,0.2446,,,true
+2026-12-03,Amazon Nova,US,232,53,0.2532,,,true
+2026-12-03,deepseek,CN,263,52.1,0.2446,,,true
+2026-12-03,Kimi,CN,290,51.7,0.252,,,true
+2026-12-03,mimo,CN,311,51.1,0.2538,,,true
+2026-12-03,Gemini,US,335,51,0.2486,,,true
+2026-12-03,Nemotron + Mercury (поиск),US,261,48.3,0.2567,,,true
+2026-12-03,wenxin,CN,227,48,0.2683,,,true
