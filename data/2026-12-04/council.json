@@ -2,7 +2,7 @@
   "schema": 1,
   "kind": "council",
   "lang": "en",
-  "generated_at": "2026-12-05T21:54:00Z",
+  "generated_at": "2026-12-06T21:31:13Z",
   "issue": "2026-12-04",
   "run_id": "2026-12-04-am",
   "tz": "America/New_York",
@@ -148,7 +148,7 @@
   ],
   "free_asset": "SOX",
   "quotes": {
-    "as_of": "2026-12-05T21:53:57Z",
+    "as_of": "2026-12-06T21:30:29Z",
     "delay_min": 15,
     "source": "yahoo|kraken",
     "live_url": "https://polyhelper-trends-votes.vadymchernets.workers.dev/quotes"
@@ -1298,7 +1298,7 @@
         "price": 26895.387,
         "chg_day_pct": -2.592,
         "chg_since_seal_pct": -2.592,
-        "at": "2026-12-04T22:15:59Z",
+        "at": "2026-12-04T22:16:00Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -12322,10 +12322,10 @@
         "source": "kraken"
       },
       "now": {
-        "price": 43616.5,
-        "chg_day_pct": -8.837,
-        "chg_since_seal_pct": -14.631,
-        "at": "2026-12-05T21:53:57Z",
+        "price": 46591.4,
+        "chg_day_pct": 6.866,
+        "chg_since_seal_pct": -8.808,
+        "at": "2026-12-06T21:30:29Z",
         "stale": false,
         "source": "kraken",
         "delay_min": 0
