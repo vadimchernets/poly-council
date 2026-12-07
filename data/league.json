@@ -2,11 +2,11 @@
   "schema": 1,
   "kind": "council-league",
   "lang": "en",
-  "generated_at": "2026-12-06T21:31:14Z",
+  "generated_at": "2026-12-07T04:27:09Z",
   "notice": "These results are based on simulated or hypothetical performance results that have certain inherent limitations. Unlike the results shown in an actual performance record, these results do not represent actual trading. Also, because these trades have not actually been executed, these results may have under-or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated or hypothetical trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to these being shown.",
   "resolved_n": 367,
   "need": 30,
-  "days_collected": 51,
+  "days_collected": 52,
   "first_day": "2026-10-16",
   "history": "collecting history: 30 of 30 resolved forecasts",
   "benchmarks": {
@@ -19166,7 +19166,7 @@
       "seat": "chatgpt",
       "name": "ChatGPT",
       "side": "US",
-      "model": "GPT-6.1 Sol",
+      "model": "GPT-6",
       "n": 349,
       "days": 32,
       "ranked": true,
@@ -20665,7 +20665,7 @@
         "seat": "chatgpt",
         "name": "ChatGPT",
         "side": "US",
-        "model": "GPT-6.1 Sol",
+        "model": "GPT-6",
         "n": 349,
         "days": 32,
         "ranked": true,
@@ -21158,6 +21158,6 @@
     }
   },
   "url": "https://top.polyhelper.ai/ai-markets/",
-  "snapshot_id": "526d7134a34e1466573e5aa384227e884ae964feb0d28c33b8fb5b057ee9bbf1",
-  "snapshot_run": "2026-12-05-btc"
+  "snapshot_id": "f2dbb55d40ade07ee23c4f4a2fb2f14e345e1fc5d2075282c7d07585cdaba745",
+  "snapshot_run": "2026-12-06-radar"
 }

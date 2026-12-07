@@ -2,14 +2,14 @@
   "schema": 1,
   "kind": "council",
   "lang": "en",
-  "generated_at": "2026-12-06T21:31:13Z",
+  "generated_at": "2026-12-07T04:27:08Z",
   "issue": "2026-12-04",
   "run_id": "2026-12-04-am",
   "tz": "America/New_York",
-  "next_at": "2026-12-06T22:15:00Z",
+  "next_at": "2026-12-07T11:40:00Z",
   "next_issue": {
-    "kind": "radar",
-    "label": "the Sunday issue: the week’s radar"
+    "kind": "weekday",
+    "label": "the weekday issue: 12 markets"
   },
   "status": "scored",
   "pinned": true,
@@ -148,7 +148,7 @@
   ],
   "free_asset": "SOX",
   "quotes": {
-    "as_of": "2026-12-06T21:30:29Z",
+    "as_of": "2026-12-07T04:26:26Z",
     "delay_min": 15,
     "source": "yahoo|kraken",
     "live_url": "https://polyhelper-trends-votes.vadymchernets.workers.dev/quotes"
@@ -5694,10 +5694,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 104.945,
-        "chg_day_pct": 0.045,
-        "chg_since_seal_pct": -0.262,
-        "at": "2026-12-04T21:59:59Z",
+        "price": 104.981,
+        "chg_day_pct": 0.079,
+        "chg_since_seal_pct": -0.228,
+        "at": "2026-12-07T04:16:25Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -7885,10 +7885,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 3783.3,
-        "chg_day_pct": 0.329,
-        "chg_since_seal_pct": 2.922,
-        "at": "2026-12-04T21:59:58Z",
+        "price": 3792.1,
+        "chg_day_pct": 0.233,
+        "chg_since_seal_pct": 3.161,
+        "at": "2026-12-07T04:16:23Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -8989,10 +8989,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 83.15,
-        "chg_day_pct": -1.434,
-        "chg_since_seal_pct": 0.739,
-        "at": "2026-12-04T21:59:58Z",
+        "price": 84.37,
+        "chg_day_pct": 1.467,
+        "chg_since_seal_pct": 2.217,
+        "at": "2026-12-07T04:16:10Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -10107,10 +10107,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 91.63,
-        "chg_day_pct": -1.41,
-        "chg_since_seal_pct": 0.836,
-        "at": "2026-12-04T21:59:30Z",
+        "price": 92.93,
+        "chg_day_pct": 1.419,
+        "chg_since_seal_pct": 2.267,
+        "at": "2026-12-07T04:15:00Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -11214,10 +11214,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 5.6555,
-        "chg_day_pct": -0.702,
-        "chg_since_seal_pct": 1.299,
-        "at": "2026-12-04T21:59:41Z",
+        "price": 5.5915,
+        "chg_day_pct": -1.132,
+        "chg_since_seal_pct": 0.152,
+        "at": "2026-12-07T04:16:23Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -12322,10 +12322,10 @@
         "source": "kraken"
       },
       "now": {
-        "price": 46591.4,
-        "chg_day_pct": 6.866,
-        "chg_since_seal_pct": -8.808,
-        "at": "2026-12-06T21:30:29Z",
+        "price": 47290.5,
+        "chg_day_pct": 7.522,
+        "chg_since_seal_pct": -7.44,
+        "at": "2026-12-07T04:26:26Z",
         "stale": false,
         "source": "kraken",
         "delay_min": 0
