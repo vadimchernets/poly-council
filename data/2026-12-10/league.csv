@@ -1,0 +1,16 @@
+date,model,country,resolved_n,direction_hit_pct,brier,consensus_brier,stars,ranked
+2026-12-10,Z.ai,CN,317,59.9,0.2419,,,true
+2026-12-10,Step 5 Preview,CN,318,57.5,0.2454,,,true
+2026-12-10,Claude,US,358,56.1,0.2469,,,true
+2026-12-10,Grok,US,399,55.1,0.2454,,,true
+2026-12-10,Qwen,CN,294,54.1,0.2604,,,true
+2026-12-10,Meta AI,US,341,54,0.2477,,,true
+2026-12-10,DeepSeek,CN,313,53,0.2438,,,true
+2026-12-10,ChatGPT,US,381,52.2,0.2485,,,true
+2026-12-10,Amazon Nova,US,285,51.9,0.2553,,,true
+2026-12-10,Kimi,CN,345,51.6,0.252,,,true
+2026-12-10,MiMo (Xiaomi),CN,341,51.3,0.2538,,,true
+2026-12-10,Mistral,EU,30,50,0.2679,,,false
+2026-12-10,Nemotron + Mercury (поиск),US,303,49.8,0.2566,,,true
+2026-12-10,Gemini,US,391,49.1,0.2504,,,true
+2026-12-10,"Wenxin (文心, Baidu; ERNIE)",CN,239,48.5,0.2659,,,true
