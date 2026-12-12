@@ -2,16 +2,16 @@
   "schema": 1,
   "kind": "council",
   "lang": "en",
-  "generated_at": "2026-12-11T21:47:23Z",
+  "generated_at": "2026-12-12T20:46:01Z",
   "issue": "2026-12-11",
   "run_id": "2026-12-11-am",
   "tz": "America/New_York",
-  "next_at": "2026-12-12T14:12:00Z",
+  "next_at": "2026-12-13T22:15:00Z",
   "next_issue": {
-    "kind": "btc_weekend",
-    "label": "the weekend issue: Bitcoin"
+    "kind": "radar",
+    "label": "the Sunday issue: the week’s radar"
   },
-  "status": "morning",
+  "status": "scored",
   "pinned": true,
   "cut": false,
   "gate": {
@@ -148,7 +148,7 @@
   ],
   "free_asset": "VIX",
   "quotes": {
-    "as_of": "2026-12-11T21:43:41Z",
+    "as_of": "2026-12-12T20:45:16Z",
     "delay_min": 15,
     "source": "yahoo|kraken",
     "live_url": "https://polyhelper-trends-votes.vadymchernets.workers.dev/quotes"
@@ -1576,7 +1576,7 @@
         "price": 26312.846,
         "chg_day_pct": 1.281,
         "chg_since_seal_pct": 1.281,
-        "at": "2026-12-11T21:43:36Z",
+        "at": "2026-12-11T22:16:00Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -4354,7 +4354,7 @@
         "price": 9167.838,
         "chg_day_pct": 4.24,
         "chg_since_seal_pct": 4.24,
-        "at": "2026-12-11T21:43:37Z",
+        "at": "2026-12-11T22:15:59Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -7105,10 +7105,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 105.478,
-        "chg_day_pct": -0.182,
-        "chg_since_seal_pct": 0.328,
-        "at": "2026-12-11T21:33:37Z",
+        "price": 105.493,
+        "chg_day_pct": -0.012,
+        "chg_since_seal_pct": 0.342,
+        "at": "2026-12-11T21:59:59Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -9847,10 +9847,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 3749.7,
-        "chg_day_pct": 0.104,
-        "chg_since_seal_pct": -0.146,
-        "at": "2026-12-11T21:33:36Z",
+        "price": 3743.7,
+        "chg_day_pct": -0.056,
+        "chg_since_seal_pct": -0.306,
+        "at": "2026-12-11T21:59:55Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -11235,10 +11235,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 76.95,
-        "chg_day_pct": -6.055,
-        "chg_since_seal_pct": -0.761,
-        "at": "2026-12-11T21:33:40Z",
+        "price": 77.2,
+        "chg_day_pct": -5.75,
+        "chg_since_seal_pct": -0.438,
+        "at": "2026-12-11T21:59:58Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -12641,10 +12641,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 82.82,
-        "chg_day_pct": -6.068,
-        "chg_since_seal_pct": -1.004,
-        "at": "2026-12-11T21:32:32Z",
+        "price": 83.04,
+        "chg_day_pct": -5.818,
+        "chg_since_seal_pct": -0.741,
+        "at": "2026-12-11T21:59:33Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -14029,10 +14029,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 5.489,
-        "chg_day_pct": -1.144,
-        "chg_since_seal_pct": -0.921,
-        "at": "2026-12-11T21:33:12Z",
+        "price": 5.464,
+        "chg_day_pct": -1.585,
+        "chg_since_seal_pct": -1.372,
+        "at": "2026-12-11T21:59:58Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -15406,10 +15406,10 @@
         "source": "kraken"
       },
       "now": {
-        "price": 46650.7,
-        "chg_day_pct": -1.423,
-        "chg_since_seal_pct": -0.497,
-        "at": "2026-12-11T21:43:41Z",
+        "price": 47763.1,
+        "chg_day_pct": 2.753,
+        "chg_since_seal_pct": 1.876,
+        "at": "2026-12-12T20:45:16Z",
         "stale": false,
         "source": "kraken",
         "delay_min": 0
@@ -16756,7 +16756,7 @@
     }
   ],
   "evening": {
-    "at": "2026-12-11T21:30:19Z",
+    "at": "2026-12-11T21:55:16Z",
     "rows": [
       {
         "asset": "SPX",
@@ -18181,6 +18181,163 @@
           "late_ref": {
             "nova": 76.8499984741211,
             "zai": 76.79000091552734
+          }
+        }
+      },
+      {
+        "asset": "BRENT",
+        "price_check": {
+          "source2": "cnbc",
+          "status": "contract_differs",
+          "accepted": {
+            "p0": 83.02999877929688,
+            "p1": 82.88999938964844,
+            "outcome": 0,
+            "noise": 0.09767602240167117,
+            "late_ref": {
+              "nova": 82.77999877929688,
+              "zai": 82.76000213623047
+            },
+            "late_outcome": {
+              "nova": 1,
+              "zai": 1
+            }
+          }
+        },
+        "1d": {
+          "expected": "down",
+          "ref": 83.02999877929688,
+          "close": 82.88999938964844,
+          "close_at": "2026-12-11T21:00:00Z",
+          "close_final": true,
+          "actual_pct": -0.169,
+          "draw": false,
+          "right": 10,
+          "of": 13,
+          "closest": "mimo",
+          "p": {
+            "chatgpt": [
+              44,
+              0
+            ],
+            "qwen": [
+              35,
+              0
+            ],
+            "wenxin": [
+              55,
+              0
+            ],
+            "nemotron": [
+              32,
+              0
+            ],
+            "stepfun": [
+              35,
+              0
+            ],
+            "kimi": [
+              40,
+              0
+            ],
+            "gemini": [
+              37,
+              0
+            ],
+            "lechat": [
+              42,
+              0
+            ],
+            "mimo": [
+              48,
+              0
+            ],
+            "deepseek": [
+              45,
+              0
+            ],
+            "grok": [
+              42,
+              0
+            ],
+            "nova": [
+              35,
+              1
+            ],
+            "zai": [
+              38,
+              1
+            ]
+          },
+          "noise": 0.0977,
+          "cw": 42,
+          "p50": {
+            "claude": [
+              50,
+              0
+            ]
+          },
+          "pall": {
+            "chatgpt": [
+              44,
+              0
+            ],
+            "qwen": [
+              35,
+              0
+            ],
+            "claude": [
+              50,
+              0
+            ],
+            "wenxin": [
+              55,
+              0
+            ],
+            "nemotron": [
+              32,
+              0
+            ],
+            "stepfun": [
+              35,
+              0
+            ],
+            "kimi": [
+              40,
+              0
+            ],
+            "gemini": [
+              37,
+              0
+            ],
+            "lechat": [
+              42,
+              0
+            ],
+            "mimo": [
+              48,
+              0
+            ],
+            "deepseek": [
+              45,
+              0
+            ],
+            "grok": [
+              42,
+              0
+            ],
+            "nova": [
+              35,
+              1
+            ],
+            "zai": [
+              38,
+              1
+            ]
+          },
+          "late_ref": {
+            "nova": 82.77999877929688,
+            "zai": 82.76000213623047
           }
         }
       },
