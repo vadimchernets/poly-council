@@ -2,24 +2,24 @@
   "schema": 1,
   "kind": "council-league",
   "lang": "en",
-  "generated_at": "2026-12-12T20:46:01Z",
+  "generated_at": "2026-12-14T21:56:46Z",
   "notice": "These results are based on simulated or hypothetical performance results that have certain inherent limitations. Unlike the results shown in an actual performance record, these results do not represent actual trading. Also, because these trades have not actually been executed, these results may have under-or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated or hypothetical trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to these being shown.",
-  "resolved_n": 421,
+  "resolved_n": 433,
   "need": 30,
-  "days_collected": 58,
+  "days_collected": 60,
   "first_day": "2026-10-16",
   "history": "collecting history: 30 of 30 resolved forecasts",
   "benchmarks": {
     "coin_brier": 0.25,
-    "consensus_brier": 0.2466,
-    "weighted_brier": 0.2465,
-    "usa_brier": 0.2456,
-    "china_brier": 0.2493,
-    "sp500_ret_pct": -8.119,
+    "consensus_brier": 0.2474,
+    "weighted_brier": 0.2472,
+    "usa_brier": 0.2461,
+    "china_brier": 0.25,
+    "sp500_ret_pct": -9.143,
     "poly_portfolio": {
-      "value": 93214.18,
-      "ret_pct": -6.786,
-      "sp500_ret_pct": -8.119,
+      "value": 92306.59,
+      "ret_pct": -7.693,
+      "sp500_ret_pct": -9.143,
       "hold_ret_pct": null
     }
   },
@@ -30,25 +30,25 @@
         "lo": 50,
         "hi": 60,
         "bin": "[50,60)",
-        "n": 3652,
+        "n": 3757,
         "said": 54.5,
-        "came": 51.7
+        "came": 51.1
       },
       {
         "lo": 60,
         "hi": 70,
         "bin": "[60,70)",
-        "n": 1080,
+        "n": 1101,
         "said": 62.5,
-        "came": 58.8
+        "came": 58.3
       },
       {
         "lo": 70,
         "hi": 80,
         "bin": "[70,80)",
-        "n": 211,
+        "n": 212,
         "said": 71.6,
-        "came": 55.5
+        "came": 55.7
       },
       {
         "lo": 80,
@@ -64,9 +64,9 @@
         "lo": 50,
         "hi": 60,
         "bin": "[50,60)",
-        "n": 329,
+        "n": 341,
         "said": 54.9,
-        "came": 50.2
+        "came": 49.9
       },
       {
         "lo": 60,
@@ -166,9 +166,9 @@
         "lo": 50,
         "hi": 60,
         "bin": "[50,60)",
-        "n": 307,
+        "n": 319,
         "said": 55.2,
-        "came": 45
+        "came": 44.2
       },
       {
         "lo": 60,
@@ -200,17 +200,17 @@
         "lo": 50,
         "hi": 60,
         "bin": "[50,60)",
-        "n": 296,
+        "n": 303,
         "said": 54.7,
-        "came": 53.4
+        "came": 52.8
       },
       {
         "lo": 60,
         "hi": 70,
         "bin": "[60,70)",
-        "n": 115,
+        "n": 120,
         "said": 63,
-        "came": 63.5
+        "came": 63.3
       },
       {
         "lo": 70,
@@ -234,9 +234,9 @@
         "lo": 50,
         "hi": 60,
         "bin": "[50,60)",
-        "n": 297,
+        "n": 309,
         "said": 54.7,
-        "came": 49.8
+        "came": 48.9
       },
       {
         "lo": 60,
@@ -302,17 +302,17 @@
         "lo": 50,
         "hi": 60,
         "bin": "[50,60)",
-        "n": 294,
+        "n": 304,
         "said": 54.2,
-        "came": 56.8
+        "came": 55.9
       },
       {
         "lo": 60,
         "hi": 70,
         "bin": "[60,70)",
-        "n": 43,
-        "said": 62.5,
-        "came": 58.1
+        "n": 45,
+        "said": 62.4,
+        "came": 55.6
       },
       {
         "lo": 70,
@@ -336,17 +336,17 @@
         "lo": 50,
         "hi": 60,
         "bin": "[50,60)",
-        "n": 148,
+        "n": 157,
         "said": 54.4,
-        "came": 46.6
+        "came": 47.1
       },
       {
         "lo": 60,
         "hi": 70,
         "bin": "[60,70)",
-        "n": 73,
-        "said": 63.7,
-        "came": 58.9
+        "n": 76,
+        "said": 63.6,
+        "came": 56.6
       },
       {
         "lo": 70,
@@ -404,9 +404,9 @@
         "lo": 50,
         "hi": 60,
         "bin": "[50,60)",
-        "n": 303,
+        "n": 315,
         "said": 54.3,
-        "came": 57.8
+        "came": 57.1
       },
       {
         "lo": 60,
@@ -438,17 +438,17 @@
         "lo": 50,
         "hi": 60,
         "bin": "[50,60)",
-        "n": 212,
+        "n": 220,
         "said": 54.7,
-        "came": 48.1
+        "came": 47.3
       },
       {
         "lo": 60,
         "hi": 70,
         "bin": "[60,70)",
-        "n": 85,
+        "n": 89,
         "said": 62.5,
-        "came": 57.6
+        "came": 57.3
       },
       {
         "lo": 70,
@@ -472,17 +472,17 @@
         "lo": 50,
         "hi": 60,
         "bin": "[50,60)",
-        "n": 123,
-        "said": 54.8,
-        "came": 53.7
+        "n": 131,
+        "said": 54.7,
+        "came": 51.9
       },
       {
         "lo": 60,
         "hi": 70,
         "bin": "[60,70)",
-        "n": 136,
+        "n": 139,
         "said": 61.8,
-        "came": 56.6
+        "came": 56.1
       },
       {
         "lo": 70,
@@ -506,25 +506,25 @@
         "lo": 50,
         "hi": 60,
         "bin": "[50,60)",
-        "n": 129,
+        "n": 134,
         "said": 54.5,
-        "came": 49.6
+        "came": 49.3
       },
       {
         "lo": 60,
         "hi": 70,
         "bin": "[60,70)",
-        "n": 130,
-        "said": 61.6,
-        "came": 49.2
+        "n": 133,
+        "said": 61.5,
+        "came": 48.9
       },
       {
         "lo": 70,
         "hi": 80,
         "bin": "[70,80)",
-        "n": 41,
+        "n": 42,
         "said": 70.6,
-        "came": 48.8
+        "came": 50
       },
       {
         "lo": 80,
@@ -540,17 +540,17 @@
         "lo": 50,
         "hi": 60,
         "bin": "[50,60)",
-        "n": 45,
-        "said": 55,
-        "came": 57.8
+        "n": 55,
+        "said": 55.1,
+        "came": 50.9
       },
       {
         "lo": 60,
         "hi": 70,
         "bin": "[60,70)",
-        "n": 7,
-        "said": 60.7,
-        "came": 28.6
+        "n": 8,
+        "said": 60.6,
+        "came": 25
       },
       {
         "lo": 70,
@@ -571,9 +571,9 @@
     ]
   },
   "together": {
-    "all_wrong": 22,
-    "minority_right": 161,
-    "rows": 430
+    "all_wrong": 26,
+    "minority_right": 164,
+    "rows": 442
   },
   "crowd": {
     "polymarket": {
@@ -19973,40 +19973,19 @@
       "name": "Z.ai",
       "side": "CN",
       "model": "GLM-5.3",
-      "n": 341,
-      "days": 32,
+      "n": 353,
+      "days": 33,
       "ranked": true,
-      "dir_pct": 58.1,
-      "brier": 0.2453,
+      "dir_pct": 57.5,
+      "brier": 0.2457,
       "consensus_brier": null,
       "stars": null,
       "stability": null,
       "worst_month_pct": null,
       "portfolio": {
-        "value": 94509.7,
-        "ret_pct": -5.49,
-        "sp500_ret_pct": -8.119,
-        "hold_ret_pct": null
-      }
-    },
-    {
-      "seat": "stepfun",
-      "name": "Step 5 Preview",
-      "side": "CN",
-      "model": "Step 5 Preview",
-      "n": 340,
-      "days": 35,
-      "ranked": true,
-      "dir_pct": 57.1,
-      "brier": 0.2456,
-      "consensus_brier": null,
-      "stars": null,
-      "stability": null,
-      "worst_month_pct": null,
-      "portfolio": {
-        "value": 97315.37,
-        "ret_pct": -2.685,
-        "sp500_ret_pct": -8.119,
+        "value": 93706.28,
+        "ret_pct": -6.294,
+        "sp500_ret_pct": -9.143,
         "hold_ret_pct": null
       }
     },
@@ -20015,19 +19994,40 @@
       "name": "Grok",
       "side": "US",
       "model": "Grok 4.7",
-      "n": 421,
-      "days": 39,
+      "n": 433,
+      "days": 40,
       "ranked": true,
-      "dir_pct": 56.8,
-      "brier": 0.2427,
+      "dir_pct": 56.4,
+      "brier": 0.2432,
       "consensus_brier": null,
       "stars": null,
       "stability": null,
       "worst_month_pct": null,
       "portfolio": {
-        "value": 93135.91,
-        "ret_pct": -6.864,
-        "sp500_ret_pct": -8.119,
+        "value": 92933.92,
+        "ret_pct": -7.066,
+        "sp500_ret_pct": -9.143,
+        "hold_ret_pct": null
+      }
+    },
+    {
+      "seat": "stepfun",
+      "name": "Step 5 Preview",
+      "side": "CN",
+      "model": "Step 5 Preview",
+      "n": 352,
+      "days": 36,
+      "ranked": true,
+      "dir_pct": 56,
+      "brier": 0.2469,
+      "consensus_brier": null,
+      "stars": null,
+      "stability": null,
+      "worst_month_pct": null,
+      "portfolio": {
+        "value": 96999.27,
+        "ret_pct": -3.001,
+        "sp500_ret_pct": -9.143,
         "hold_ret_pct": null
       }
     },
@@ -20046,9 +20046,9 @@
       "stability": null,
       "worst_month_pct": null,
       "portfolio": {
-        "value": 93139.64,
-        "ret_pct": -6.86,
-        "sp500_ret_pct": -8.119,
+        "value": 92586.85,
+        "ret_pct": -7.413,
+        "sp500_ret_pct": -9.143,
         "hold_ret_pct": null
       }
     },
@@ -20067,9 +20067,9 @@
       "stability": null,
       "worst_month_pct": null,
       "portfolio": {
-        "value": 101221.16,
-        "ret_pct": 1.221,
-        "sp500_ret_pct": -8.119,
+        "value": 101543.36,
+        "ret_pct": 1.543,
+        "sp500_ret_pct": -9.143,
         "hold_ret_pct": null
       }
     },
@@ -20088,30 +20088,9 @@
       "stability": null,
       "worst_month_pct": null,
       "portfolio": {
-        "value": 92353.17,
-        "ret_pct": -7.647,
-        "sp500_ret_pct": -8.119,
-        "hold_ret_pct": null
-      }
-    },
-    {
-      "seat": "lechat",
-      "name": "Mistral",
-      "side": "EU",
-      "model": "Mistral Large 4 or Medium 3.5",
-      "n": 52,
-      "days": 5,
-      "ranked": false,
-      "dir_pct": 53.8,
-      "brier": 0.2533,
-      "consensus_brier": null,
-      "stars": null,
-      "stability": null,
-      "worst_month_pct": null,
-      "portfolio": {
-        "value": 100244.37,
-        "ret_pct": 0.244,
-        "sp500_ret_pct": -8.119,
+        "value": 92159.45,
+        "ret_pct": -7.841,
+        "sp500_ret_pct": -9.143,
         "hold_ret_pct": null
       }
     },
@@ -20120,19 +20099,19 @@
       "name": "Qwen",
       "side": "CN",
       "model": "Qwen3.8-Max",
-      "n": 314,
-      "days": 32,
+      "n": 325,
+      "days": 33,
       "ranked": true,
-      "dir_pct": 53.8,
-      "brier": 0.2607,
+      "dir_pct": 52.9,
+      "brier": 0.2612,
       "consensus_brier": null,
       "stars": null,
       "stability": null,
       "worst_month_pct": null,
       "portfolio": {
-        "value": 91394.55,
-        "ret_pct": -8.605,
-        "sp500_ret_pct": -8.119,
+        "value": 91529.19,
+        "ret_pct": -8.471,
+        "sp500_ret_pct": -9.143,
         "hold_ret_pct": null
       }
     },
@@ -20140,41 +20119,20 @@
       "seat": "chatgpt",
       "name": "ChatGPT",
       "side": "US",
-      "model": "GPT-6.1 Sol",
-      "n": 404,
-      "days": 37,
+      "model": "GPT-6",
+      "n": 416,
+      "days": 38,
       "ranked": true,
-      "dir_pct": 53,
-      "brier": 0.2472,
+      "dir_pct": 52.6,
+      "brier": 0.2477,
       "consensus_brier": null,
       "stars": null,
       "stability": null,
       "worst_month_pct": null,
       "portfolio": {
-        "value": 95258.76,
-        "ret_pct": -4.741,
-        "sp500_ret_pct": -8.119,
-        "hold_ret_pct": null
-      }
-    },
-    {
-      "seat": "kimi",
-      "name": "Kimi",
-      "side": "CN",
-      "model": "Kimi K3",
-      "n": 366,
-      "days": 35,
-      "ranked": true,
-      "dir_pct": 51.4,
-      "brier": 0.2521,
-      "consensus_brier": null,
-      "stars": null,
-      "stability": null,
-      "worst_month_pct": null,
-      "portfolio": {
-        "value": 94057.67,
-        "ret_pct": -5.942,
-        "sp500_ret_pct": -8.119,
+        "value": 95056.53,
+        "ret_pct": -4.943,
+        "sp500_ret_pct": -9.143,
         "hold_ret_pct": null
       }
     },
@@ -20193,30 +20151,30 @@
       "stability": null,
       "worst_month_pct": null,
       "portfolio": {
-        "value": 96892.78,
-        "ret_pct": -3.107,
-        "sp500_ret_pct": -8.119,
+        "value": 96546.66,
+        "ret_pct": -3.453,
+        "sp500_ret_pct": -9.143,
         "hold_ret_pct": null
       }
     },
     {
-      "seat": "nemotron",
-      "name": "Nemotron + Mercury (поиск)",
-      "side": "US",
-      "model": "Nemotron 3 Ultra",
-      "n": 325,
-      "days": 34,
+      "seat": "kimi",
+      "name": "Kimi",
+      "side": "CN",
+      "model": "Kimi K3",
+      "n": 378,
+      "days": 36,
       "ranked": true,
       "dir_pct": 50.5,
-      "brier": 0.255,
+      "brier": 0.2529,
       "consensus_brier": null,
       "stars": null,
       "stability": null,
       "worst_month_pct": null,
       "portfolio": {
-        "value": 96004.17,
-        "ret_pct": -3.996,
-        "sp500_ret_pct": -8.119,
+        "value": 93263.82,
+        "ret_pct": -6.736,
+        "sp500_ret_pct": -9.143,
         "hold_ret_pct": null
       }
     },
@@ -20225,40 +20183,40 @@
       "name": "Amazon Nova",
       "side": "US",
       "model": "Amazon Nova",
-      "n": 307,
-      "days": 32,
+      "n": 316,
+      "days": 33,
       "ranked": true,
-      "dir_pct": 50.2,
-      "brier": 0.259,
+      "dir_pct": 50,
+      "brier": 0.2589,
       "consensus_brier": null,
       "stars": null,
       "stability": null,
       "worst_month_pct": null,
       "portfolio": {
-        "value": 85436.63,
-        "ret_pct": -14.563,
-        "sp500_ret_pct": -8.119,
+        "value": 84152.63,
+        "ret_pct": -15.847,
+        "sp500_ret_pct": -9.143,
         "hold_ret_pct": null
       }
     },
     {
-      "seat": "gemini",
-      "name": "Gemini",
+      "seat": "nemotron",
+      "name": "Nemotron + Mercury (поиск)",
       "side": "US",
-      "model": "Gemini 4 Argon",
-      "n": 413,
-      "days": 38,
+      "model": "Nemotron 3 Ultra",
+      "n": 337,
+      "days": 35,
       "ranked": true,
       "dir_pct": 49.9,
-      "brier": 0.2494,
+      "brier": 0.2556,
       "consensus_brier": null,
       "stars": null,
       "stability": null,
       "worst_month_pct": null,
       "portfolio": {
-        "value": 90432.42,
-        "ret_pct": -9.568,
-        "sp500_ret_pct": -8.119,
+        "value": 95058.19,
+        "ret_pct": -4.942,
+        "sp500_ret_pct": -9.143,
         "hold_ret_pct": null
       }
     },
@@ -20267,19 +20225,61 @@
       "name": "Wenxin (文心, Baidu; ERNIE)",
       "side": "CN",
       "model": "ERNIE 5.1",
-      "n": 262,
-      "days": 25,
+      "n": 274,
+      "days": 26,
       "ranked": true,
-      "dir_pct": 49.6,
-      "brier": 0.2625,
+      "dir_pct": 49.3,
+      "brier": 0.2634,
       "consensus_brier": null,
       "stars": null,
       "stability": null,
       "worst_month_pct": null,
       "portfolio": {
-        "value": 87295.2,
-        "ret_pct": -12.705,
-        "sp500_ret_pct": -8.119,
+        "value": 87052.51,
+        "ret_pct": -12.947,
+        "sp500_ret_pct": -9.143,
+        "hold_ret_pct": null
+      }
+    },
+    {
+      "seat": "gemini",
+      "name": "Gemini",
+      "side": "US",
+      "model": "Gemini 4 Argon",
+      "n": 425,
+      "days": 39,
+      "ranked": true,
+      "dir_pct": 49.2,
+      "brier": 0.2502,
+      "consensus_brier": null,
+      "stars": null,
+      "stability": null,
+      "worst_month_pct": null,
+      "portfolio": {
+        "value": 89467.33,
+        "ret_pct": -10.533,
+        "sp500_ret_pct": -9.143,
+        "hold_ret_pct": null
+      }
+    },
+    {
+      "seat": "lechat",
+      "name": "Mistral",
+      "side": "EU",
+      "model": "Mistral Large 4 or Medium 3.5",
+      "n": 63,
+      "days": 6,
+      "ranked": false,
+      "dir_pct": 47.6,
+      "brier": 0.2604,
+      "consensus_brier": null,
+      "stars": null,
+      "stability": null,
+      "worst_month_pct": null,
+      "portfolio": {
+        "value": 100018.68,
+        "ret_pct": 0.019,
+        "sp500_ret_pct": -9.143,
         "hold_ret_pct": null
       }
     }
@@ -20287,11 +20287,11 @@
   "by_asset": {
     "SPX": {
       "chatgpt": {
-        "n": 33,
+        "n": 34,
         "right": 16,
-        "called": 33,
+        "called": 34,
         "since": "2026-10-19",
-        "brier": 0.243
+        "brier": 0.2448
       },
       "claude": {
         "n": 32,
@@ -20308,25 +20308,25 @@
         "brier": 0.2337
       },
       "gemini": {
-        "n": 34,
+        "n": 35,
         "right": 24,
-        "called": 34,
+        "called": 35,
         "since": "2026-10-19",
-        "brier": 0.2314
+        "brier": 0.2344
       },
       "grok": {
-        "n": 36,
+        "n": 37,
         "right": 22,
-        "called": 36,
+        "called": 37,
         "since": "2026-10-19",
-        "brier": 0.2287
+        "brier": 0.2316
       },
       "kimi": {
-        "n": 31,
+        "n": 32,
         "right": 16,
-        "called": 31,
+        "called": 32,
         "since": "2026-10-19",
-        "brier": 0.2497
+        "brier": 0.2517
       },
       "mimo": {
         "n": 29,
@@ -20336,18 +20336,18 @@
         "brier": 0.239
       },
       "stepfun": {
-        "n": 30,
+        "n": 31,
         "right": 17,
-        "called": 30,
+        "called": 31,
         "since": "2026-10-20",
-        "brier": 0.2407
+        "brier": 0.2438
       },
       "wenxin": {
-        "n": 23,
+        "n": 24,
         "right": 15,
-        "called": 23,
+        "called": 24,
         "since": "2026-10-20",
-        "brier": 0.2537
+        "brier": 0.2572
       },
       "meta": {
         "n": 30,
@@ -20357,25 +20357,25 @@
         "brier": 0.2358
       },
       "zai": {
-        "n": 30,
-        "right": 19,
-        "called": 30,
-        "since": "2026-10-21",
-        "brier": 0.2436
-      },
-      "nemotron": {
         "n": 31,
         "right": 19,
         "called": 31,
+        "since": "2026-10-21",
+        "brier": 0.2448
+      },
+      "nemotron": {
+        "n": 32,
+        "right": 19,
+        "called": 32,
         "since": "2026-10-23",
-        "brier": 0.2467
+        "brier": 0.2485
       },
       "qwen": {
-        "n": 32,
+        "n": 33,
         "right": 17,
-        "called": 32,
+        "called": 33,
         "since": "2026-10-26",
-        "brier": 0.248
+        "brier": 0.2496
       },
       "nova": {
         "n": 26,
@@ -20385,20 +20385,20 @@
         "brier": 0.247
       },
       "lechat": {
-        "n": 5,
+        "n": 6,
         "right": 4,
-        "called": 5,
+        "called": 6,
         "since": "2026-12-07",
-        "brier": 0.2253
+        "brier": 0.2438
       }
     },
     "NDX": {
       "chatgpt": {
-        "n": 34,
+        "n": 35,
         "right": 19,
-        "called": 34,
+        "called": 35,
         "since": "2026-10-19",
-        "brier": 0.2409
+        "brier": 0.2421
       },
       "claude": {
         "n": 29,
@@ -20415,25 +20415,25 @@
         "brier": 0.2225
       },
       "gemini": {
-        "n": 35,
-        "right": 17,
-        "called": 35,
-        "since": "2026-10-19",
-        "brier": 0.2424
-      },
-      "grok": {
         "n": 36,
-        "right": 24,
+        "right": 17,
         "called": 36,
         "since": "2026-10-19",
-        "brier": 0.224
+        "brier": 0.244
+      },
+      "grok": {
+        "n": 37,
+        "right": 24,
+        "called": 37,
+        "since": "2026-10-19",
+        "brier": 0.2253
       },
       "kimi": {
-        "n": 32,
+        "n": 33,
         "right": 17,
-        "called": 32,
+        "called": 33,
         "since": "2026-10-19",
-        "brier": 0.2515
+        "brier": 0.2541
       },
       "mimo": {
         "n": 29,
@@ -20450,62 +20450,62 @@
         "brier": 0.2306
       },
       "stepfun": {
-        "n": 31,
+        "n": 32,
         "right": 20,
-        "called": 31,
+        "called": 32,
         "since": "2026-10-20",
-        "brier": 0.2391
+        "brier": 0.2418
       },
       "wenxin": {
-        "n": 23,
+        "n": 24,
         "right": 14,
-        "called": 23,
+        "called": 24,
         "since": "2026-10-20",
-        "brier": 0.2571
+        "brier": 0.259
       },
       "zai": {
-        "n": 27,
+        "n": 28,
         "right": 18,
-        "called": 27,
+        "called": 28,
         "since": "2026-10-21",
-        "brier": 0.2319
+        "brier": 0.2333
       },
       "nemotron": {
-        "n": 29,
+        "n": 30,
         "right": 20,
-        "called": 29,
+        "called": 30,
         "since": "2026-10-23",
-        "brier": 0.2257
+        "brier": 0.2294
       },
       "qwen": {
-        "n": 29,
+        "n": 30,
         "right": 19,
-        "called": 29,
+        "called": 30,
         "since": "2026-10-26",
-        "brier": 0.2529
+        "brier": 0.2557
       },
       "nova": {
-        "n": 28,
+        "n": 29,
         "right": 16,
-        "called": 28,
+        "called": 29,
         "since": "2026-10-28",
-        "brier": 0.2326
+        "brier": 0.235
       },
       "lechat": {
-        "n": 4,
+        "n": 5,
         "right": 3,
-        "called": 4,
+        "called": 5,
         "since": "2026-12-08",
-        "brier": 0.2382
+        "brier": 0.2579
       }
     },
     "SOX": {
       "chatgpt": {
-        "n": 36,
+        "n": 37,
         "right": 17,
-        "called": 36,
+        "called": 37,
         "since": "2026-10-19",
-        "brier": 0.262
+        "brier": 0.2631
       },
       "claude": {
         "n": 32,
@@ -20522,25 +20522,25 @@
         "brier": 0.2403
       },
       "gemini": {
-        "n": 37,
-        "right": 21,
-        "called": 37,
-        "since": "2026-10-19",
-        "brier": 0.2416
-      },
-      "grok": {
         "n": 38,
-        "right": 22,
+        "right": 21,
         "called": 38,
         "since": "2026-10-19",
-        "brier": 0.2388
+        "brier": 0.2429
+      },
+      "grok": {
+        "n": 39,
+        "right": 23,
+        "called": 39,
+        "since": "2026-10-19",
+        "brier": 0.2374
       },
       "kimi": {
-        "n": 33,
+        "n": 34,
         "right": 15,
-        "called": 33,
+        "called": 34,
         "since": "2026-10-19",
-        "brier": 0.2597
+        "brier": 0.2617
       },
       "mimo": {
         "n": 31,
@@ -20557,39 +20557,39 @@
         "brier": 0.2407
       },
       "stepfun": {
-        "n": 30,
+        "n": 31,
         "right": 15,
-        "called": 30,
+        "called": 31,
         "since": "2026-10-20",
-        "brier": 0.2661
+        "brier": 0.2692
       },
       "wenxin": {
-        "n": 24,
+        "n": 25,
         "right": 14,
-        "called": 24,
+        "called": 25,
         "since": "2026-10-20",
-        "brier": 0.2724
+        "brier": 0.2784
       },
       "zai": {
-        "n": 30,
+        "n": 31,
         "right": 16,
-        "called": 30,
+        "called": 31,
         "since": "2026-10-21",
-        "brier": 0.2523
+        "brier": 0.2525
       },
       "nemotron": {
-        "n": 32,
+        "n": 33,
         "right": 18,
-        "called": 32,
+        "called": 33,
         "since": "2026-10-23",
-        "brier": 0.2549
+        "brier": 0.26
       },
       "qwen": {
-        "n": 31,
+        "n": 32,
         "right": 20,
-        "called": 31,
+        "called": 32,
         "since": "2026-10-26",
-        "brier": 0.2397
+        "brier": 0.2435
       },
       "nova": {
         "n": 31,
@@ -20599,20 +20599,20 @@
         "brier": 0.274
       },
       "lechat": {
-        "n": 5,
+        "n": 6,
         "right": 3,
-        "called": 5,
+        "called": 6,
         "since": "2026-12-07",
-        "brier": 0.2748
+        "brier": 0.289
       }
     },
     "US10Y": {
       "chatgpt": {
-        "n": 32,
+        "n": 33,
         "right": 13,
-        "called": 32,
+        "called": 33,
         "since": "2026-10-19",
-        "brier": 0.2694
+        "brier": 0.2701
       },
       "claude": {
         "n": 32,
@@ -20629,25 +20629,25 @@
         "brier": 0.2664
       },
       "gemini": {
-        "n": 31,
+        "n": 32,
         "right": 14,
-        "called": 31,
+        "called": 32,
         "since": "2026-10-19",
-        "brier": 0.266
+        "brier": 0.2664
       },
       "grok": {
-        "n": 33,
+        "n": 34,
         "right": 19,
-        "called": 33,
+        "called": 34,
         "since": "2026-10-19",
-        "brier": 0.2474
+        "brier": 0.249
       },
       "kimi": {
-        "n": 28,
-        "right": 12,
-        "called": 28,
+        "n": 29,
+        "right": 13,
+        "called": 29,
         "since": "2026-10-19",
-        "brier": 0.2793
+        "brier": 0.2766
       },
       "meta": {
         "n": 27,
@@ -20664,39 +20664,39 @@
         "brier": 0.2748
       },
       "stepfun": {
-        "n": 26,
+        "n": 27,
         "right": 12,
-        "called": 26,
+        "called": 27,
         "since": "2026-10-20",
-        "brier": 0.2493
+        "brier": 0.2501
       },
       "wenxin": {
-        "n": 21,
-        "right": 6,
-        "called": 21,
+        "n": 22,
+        "right": 7,
+        "called": 22,
         "since": "2026-10-20",
-        "brier": 0.3253
+        "brier": 0.3198
       },
       "zai": {
-        "n": 22,
-        "right": 14,
-        "called": 22,
+        "n": 23,
+        "right": 15,
+        "called": 23,
         "since": "2026-10-21",
-        "brier": 0.2402
+        "brier": 0.2398
       },
       "nemotron": {
-        "n": 26,
-        "right": 12,
-        "called": 26,
+        "n": 27,
+        "right": 13,
+        "called": 27,
         "since": "2026-10-23",
-        "brier": 0.2731
+        "brier": 0.2675
       },
       "nova": {
-        "n": 26,
-        "right": 14,
-        "called": 26,
+        "n": 27,
+        "right": 15,
+        "called": 27,
         "since": "2026-10-28",
-        "brier": 0.2602
+        "brier": 0.2565
       },
       "qwen": {
         "n": 22,
@@ -20706,20 +20706,20 @@
         "brier": 0.3274
       },
       "lechat": {
-        "n": 5,
-        "right": 1,
-        "called": 5,
+        "n": 6,
+        "right": 2,
+        "called": 6,
         "since": "2026-12-07",
-        "brier": 0.294
+        "brier": 0.2787
       }
     },
     "DXY": {
       "chatgpt": {
-        "n": 31,
-        "right": 17,
-        "called": 31,
+        "n": 32,
+        "right": 18,
+        "called": 32,
         "since": "2026-10-19",
-        "brier": 0.2549
+        "brier": 0.2527
       },
       "claude": {
         "n": 30,
@@ -20736,25 +20736,25 @@
         "brier": 0.2405
       },
       "gemini": {
-        "n": 32,
-        "right": 20,
-        "called": 32,
+        "n": 33,
+        "right": 21,
+        "called": 33,
         "since": "2026-10-19",
-        "brier": 0.238
+        "brier": 0.2367
       },
       "grok": {
-        "n": 31,
-        "right": 20,
-        "called": 31,
+        "n": 32,
+        "right": 21,
+        "called": 32,
         "since": "2026-10-19",
-        "brier": 0.2488
+        "brier": 0.2482
       },
       "kimi": {
-        "n": 24,
-        "right": 16,
-        "called": 24,
+        "n": 25,
+        "right": 17,
+        "called": 25,
         "since": "2026-10-19",
-        "brier": 0.2293
+        "brier": 0.2294
       },
       "mimo": {
         "n": 26,
@@ -20771,46 +20771,46 @@
         "brier": 0.2409
       },
       "stepfun": {
-        "n": 23,
-        "right": 15,
-        "called": 23,
+        "n": 24,
+        "right": 16,
+        "called": 24,
         "since": "2026-10-20",
-        "brier": 0.2357
+        "brier": 0.2343
       },
       "wenxin": {
-        "n": 23,
-        "right": 13,
-        "called": 23,
+        "n": 24,
+        "right": 14,
+        "called": 24,
         "since": "2026-10-20",
-        "brier": 0.2403
+        "brier": 0.2387
       },
       "zai": {
-        "n": 26,
-        "right": 15,
-        "called": 26,
+        "n": 27,
+        "right": 16,
+        "called": 27,
         "since": "2026-10-22",
-        "brier": 0.2508
+        "brier": 0.2501
       },
       "nemotron": {
-        "n": 23,
+        "n": 24,
         "right": 11,
-        "called": 23,
+        "called": 24,
         "since": "2026-10-23",
-        "brier": 0.2642
+        "brier": 0.2682
       },
       "qwen": {
-        "n": 24,
-        "right": 15,
-        "called": 24,
+        "n": 25,
+        "right": 16,
+        "called": 25,
         "since": "2026-10-26",
-        "brier": 0.2536
+        "brier": 0.2516
       },
       "nova": {
-        "n": 23,
-        "right": 11,
-        "called": 23,
+        "n": 24,
+        "right": 12,
+        "called": 24,
         "since": "2026-10-28",
-        "brier": 0.259
+        "brier": 0.2567
       },
       "lechat": {
         "n": 3,
@@ -20822,11 +20822,11 @@
     },
     "VIX": {
       "chatgpt": {
-        "n": 35,
-        "right": 19,
-        "called": 35,
+        "n": 36,
+        "right": 20,
+        "called": 36,
         "since": "2026-10-19",
-        "brier": 0.2525
+        "brier": 0.2514
       },
       "claude": {
         "n": 37,
@@ -20843,25 +20843,25 @@
         "brier": 0.2436
       },
       "gemini": {
-        "n": 36,
-        "right": 19,
-        "called": 36,
-        "since": "2026-10-19",
-        "brier": 0.2377
-      },
-      "grok": {
         "n": 37,
-        "right": 21,
+        "right": 20,
         "called": 37,
         "since": "2026-10-19",
-        "brier": 0.2332
+        "brier": 0.2375
+      },
+      "grok": {
+        "n": 38,
+        "right": 21,
+        "called": 38,
+        "since": "2026-10-19",
+        "brier": 0.2365
       },
       "kimi": {
-        "n": 31,
+        "n": 32,
         "right": 16,
-        "called": 31,
+        "called": 32,
         "since": "2026-10-19",
-        "brier": 0.252
+        "brier": 0.2547
       },
       "mimo": {
         "n": 31,
@@ -20878,62 +20878,62 @@
         "brier": 0.2439
       },
       "stepfun": {
-        "n": 29,
+        "n": 30,
         "right": 21,
-        "called": 29,
+        "called": 30,
         "since": "2026-10-20",
-        "brier": 0.2181
+        "brier": 0.2217
       },
       "wenxin": {
-        "n": 25,
+        "n": 26,
         "right": 17,
-        "called": 25,
+        "called": 26,
         "since": "2026-10-20",
-        "brier": 0.2353
+        "brier": 0.2401
       },
       "zai": {
-        "n": 28,
+        "n": 29,
         "right": 19,
-        "called": 28,
+        "called": 29,
         "since": "2026-10-22",
-        "brier": 0.2425
+        "brier": 0.245
       },
       "nemotron": {
-        "n": 29,
-        "right": 13,
-        "called": 29,
+        "n": 30,
+        "right": 14,
+        "called": 30,
         "since": "2026-10-23",
-        "brier": 0.257
+        "brier": 0.2551
       },
       "qwen": {
-        "n": 31,
+        "n": 32,
         "right": 19,
-        "called": 31,
+        "called": 32,
         "since": "2026-10-26",
-        "brier": 0.2533
+        "brier": 0.2566
       },
       "nova": {
-        "n": 30,
-        "right": 17,
-        "called": 30,
+        "n": 31,
+        "right": 18,
+        "called": 31,
         "since": "2026-10-28",
-        "brier": 0.2648
+        "brier": 0.2591
       },
       "lechat": {
-        "n": 4,
+        "n": 5,
         "right": 2,
-        "called": 4,
+        "called": 5,
         "since": "2026-12-08",
-        "brier": 0.2534
+        "brier": 0.2632
       }
     },
     "GOLD": {
       "chatgpt": {
-        "n": 34,
-        "right": 21,
-        "called": 34,
+        "n": 35,
+        "right": 22,
+        "called": 35,
         "since": "2026-10-19",
-        "brier": 0.2367
+        "brier": 0.2363
       },
       "claude": {
         "n": 29,
@@ -20950,25 +20950,25 @@
         "brier": 0.2335
       },
       "gemini": {
-        "n": 36,
-        "right": 13,
-        "called": 36,
-        "since": "2026-10-19",
-        "brier": 0.2639
-      },
-      "grok": {
         "n": 37,
-        "right": 19,
+        "right": 13,
         "called": 37,
         "since": "2026-10-19",
-        "brier": 0.24
+        "brier": 0.2646
+      },
+      "grok": {
+        "n": 38,
+        "right": 20,
+        "called": 38,
+        "since": "2026-10-19",
+        "brier": 0.2373
       },
       "kimi": {
-        "n": 32,
-        "right": 17,
-        "called": 32,
+        "n": 33,
+        "right": 18,
+        "called": 33,
         "since": "2026-10-19",
-        "brier": 0.2511
+        "brier": 0.2489
       },
       "mimo": {
         "n": 30,
@@ -20985,62 +20985,62 @@
         "brier": 0.2335
       },
       "stepfun": {
-        "n": 29,
-        "right": 19,
-        "called": 29,
+        "n": 30,
+        "right": 20,
+        "called": 30,
         "since": "2026-10-20",
-        "brier": 0.2402
+        "brier": 0.2392
       },
       "wenxin": {
-        "n": 22,
-        "right": 10,
-        "called": 22,
+        "n": 23,
+        "right": 11,
+        "called": 23,
         "since": "2026-10-20",
-        "brier": 0.2489
+        "brier": 0.2481
       },
       "zai": {
-        "n": 29,
-        "right": 18,
-        "called": 29,
+        "n": 30,
+        "right": 19,
+        "called": 30,
         "since": "2026-10-21",
-        "brier": 0.233
+        "brier": 0.2311
       },
       "nemotron": {
-        "n": 29,
+        "n": 30,
         "right": 10,
-        "called": 29,
+        "called": 30,
         "since": "2026-10-23",
-        "brier": 0.2741
+        "brier": 0.2762
       },
       "qwen": {
-        "n": 22,
+        "n": 23,
         "right": 9,
-        "called": 22,
+        "called": 23,
         "since": "2026-10-26",
-        "brier": 0.2696
+        "brier": 0.271
       },
       "nova": {
-        "n": 26,
+        "n": 27,
         "right": 9,
-        "called": 26,
+        "called": 27,
         "since": "2026-10-28",
-        "brier": 0.2821
+        "brier": 0.285
       },
       "lechat": {
-        "n": 5,
-        "right": 2,
-        "called": 5,
+        "n": 6,
+        "right": 3,
+        "called": 6,
         "since": "2026-12-07",
-        "brier": 0.2691
+        "brier": 0.258
       }
     },
     "WTI": {
       "chatgpt": {
-        "n": 34,
+        "n": 35,
         "right": 17,
-        "called": 34,
+        "called": 35,
         "since": "2026-10-19",
-        "brier": 0.2516
+        "brier": 0.253
       },
       "claude": {
         "n": 34,
@@ -21057,25 +21057,25 @@
         "brier": 0.2592
       },
       "gemini": {
-        "n": 33,
+        "n": 34,
         "right": 13,
-        "called": 33,
+        "called": 34,
         "since": "2026-10-19",
-        "brier": 0.2702
+        "brier": 0.2712
       },
       "grok": {
-        "n": 36,
+        "n": 37,
         "right": 18,
-        "called": 36,
+        "called": 37,
         "since": "2026-10-19",
-        "brier": 0.2686
+        "brier": 0.2701
       },
       "kimi": {
-        "n": 32,
+        "n": 33,
         "right": 16,
-        "called": 32,
+        "called": 33,
         "since": "2026-10-19",
-        "brier": 0.2517
+        "brier": 0.2532
       },
       "mimo": {
         "n": 31,
@@ -21092,62 +21092,62 @@
         "brier": 0.2546
       },
       "stepfun": {
-        "n": 31,
+        "n": 32,
         "right": 16,
-        "called": 31,
+        "called": 32,
         "since": "2026-10-20",
-        "brier": 0.2479
+        "brier": 0.2493
       },
       "wenxin": {
-        "n": 21,
+        "n": 22,
         "right": 5,
-        "called": 21,
+        "called": 22,
         "since": "2026-10-20",
         "brier": 0.3024
       },
       "zai": {
-        "n": 30,
+        "n": 31,
         "right": 16,
-        "called": 30,
+        "called": 31,
         "since": "2026-10-21",
-        "brier": 0.2522
+        "brier": 0.2539
       },
       "nemotron": {
-        "n": 28,
+        "n": 29,
         "right": 13,
-        "called": 28,
+        "called": 29,
         "since": "2026-10-23",
-        "brier": 0.2574
+        "brier": 0.2578
       },
       "qwen": {
-        "n": 26,
+        "n": 27,
         "right": 13,
-        "called": 26,
+        "called": 27,
         "since": "2026-10-27",
-        "brier": 0.2728
+        "brier": 0.2727
       },
       "nova": {
-        "n": 27,
+        "n": 28,
         "right": 10,
-        "called": 27,
+        "called": 28,
         "since": "2026-10-28",
-        "brier": 0.2748
+        "brier": 0.2757
       },
       "lechat": {
-        "n": 4,
+        "n": 5,
         "right": 2,
-        "called": 4,
+        "called": 5,
         "since": "2026-12-07",
-        "brier": 0.238
+        "brier": 0.2576
       }
     },
     "BRENT": {
       "chatgpt": {
-        "n": 36,
+        "n": 37,
         "right": 18,
-        "called": 36,
+        "called": 37,
         "since": "2026-10-19",
-        "brier": 0.2462
+        "brier": 0.248
       },
       "claude": {
         "n": 38,
@@ -21164,25 +21164,25 @@
         "brier": 0.2524
       },
       "gemini": {
-        "n": 38,
-        "right": 17,
-        "called": 38,
-        "since": "2026-10-19",
-        "brier": 0.2502
-      },
-      "grok": {
         "n": 39,
-        "right": 19,
+        "right": 17,
         "called": 39,
         "since": "2026-10-19",
-        "brier": 0.2576
+        "brier": 0.2513
+      },
+      "grok": {
+        "n": 40,
+        "right": 19,
+        "called": 40,
+        "since": "2026-10-19",
+        "brier": 0.2585
       },
       "kimi": {
-        "n": 33,
+        "n": 34,
         "right": 17,
-        "called": 33,
+        "called": 34,
         "since": "2026-10-19",
-        "brier": 0.2397
+        "brier": 0.2413
       },
       "mimo": {
         "n": 32,
@@ -21192,18 +21192,18 @@
         "brier": 0.2621
       },
       "stepfun": {
-        "n": 34,
+        "n": 35,
         "right": 18,
-        "called": 34,
+        "called": 35,
         "since": "2026-10-20",
-        "brier": 0.2453
+        "brier": 0.2463
       },
       "wenxin": {
-        "n": 20,
+        "n": 21,
         "right": 6,
-        "called": 20,
+        "called": 21,
         "since": "2026-10-20",
-        "brier": 0.2927
+        "brier": 0.2932
       },
       "meta": {
         "n": 31,
@@ -21213,48 +21213,48 @@
         "brier": 0.248
       },
       "zai": {
-        "n": 32,
+        "n": 33,
         "right": 18,
-        "called": 32,
+        "called": 33,
         "since": "2026-10-21",
-        "brier": 0.2481
+        "brier": 0.2498
       },
       "nemotron": {
-        "n": 24,
+        "n": 25,
         "right": 11,
-        "called": 24,
+        "called": 25,
         "since": "2026-10-23",
-        "brier": 0.254
+        "brier": 0.2542
       },
       "qwen": {
-        "n": 27,
+        "n": 28,
         "right": 14,
-        "called": 27,
+        "called": 28,
         "since": "2026-10-26",
-        "brier": 0.2712
+        "brier": 0.2711
       },
       "nova": {
-        "n": 25,
+        "n": 26,
         "right": 10,
-        "called": 25,
+        "called": 26,
         "since": "2026-10-28",
-        "brier": 0.2543
+        "brier": 0.2561
       },
       "lechat": {
-        "n": 4,
+        "n": 5,
         "right": 2,
-        "called": 4,
+        "called": 5,
         "since": "2026-12-07",
-        "brier": 0.2406
+        "brier": 0.2552
       }
     },
     "COPPER": {
       "chatgpt": {
-        "n": 33,
-        "right": 22,
-        "called": 33,
+        "n": 34,
+        "right": 23,
+        "called": 34,
         "since": "2026-10-19",
-        "brier": 0.2314
+        "brier": 0.2309
       },
       "claude": {
         "n": 24,
@@ -21271,25 +21271,25 @@
         "brier": 0.2338
       },
       "gemini": {
-        "n": 34,
-        "right": 18,
-        "called": 34,
+        "n": 35,
+        "right": 19,
+        "called": 35,
         "since": "2026-10-19",
-        "brier": 0.2437
+        "brier": 0.243
       },
       "grok": {
-        "n": 31,
-        "right": 24,
-        "called": 31,
+        "n": 32,
+        "right": 25,
+        "called": 32,
         "since": "2026-10-19",
-        "brier": 0.2265
+        "brier": 0.2234
       },
       "kimi": {
-        "n": 30,
+        "n": 31,
         "right": 18,
-        "called": 30,
+        "called": 31,
         "since": "2026-10-19",
-        "brier": 0.2382
+        "brier": 0.2393
       },
       "mimo": {
         "n": 29,
@@ -21306,62 +21306,62 @@
         "brier": 0.2544
       },
       "zai": {
-        "n": 28,
-        "right": 18,
-        "called": 28,
+        "n": 29,
+        "right": 19,
+        "called": 29,
         "since": "2026-10-21",
-        "brier": 0.2407
+        "brier": 0.2397
       },
       "stepfun": {
-        "n": 24,
-        "right": 16,
-        "called": 24,
+        "n": 25,
+        "right": 17,
+        "called": 25,
         "since": "2026-10-22",
-        "brier": 0.2448
+        "brier": 0.2446
       },
       "nemotron": {
-        "n": 29,
-        "right": 16,
-        "called": 29,
+        "n": 30,
+        "right": 17,
+        "called": 30,
         "since": "2026-10-23",
-        "brier": 0.2569
+        "brier": 0.256
       },
       "qwen": {
-        "n": 21,
-        "right": 11,
-        "called": 21,
+        "n": 22,
+        "right": 12,
+        "called": 22,
         "since": "2026-10-26",
-        "brier": 0.2565
+        "brier": 0.2521
       },
       "nova": {
-        "n": 23,
+        "n": 24,
         "right": 10,
-        "called": 23,
+        "called": 24,
         "since": "2026-10-28",
-        "brier": 0.2821
+        "brier": 0.2853
       },
       "wenxin": {
-        "n": 20,
-        "right": 13,
-        "called": 20,
+        "n": 21,
+        "right": 14,
+        "called": 21,
         "since": "2026-10-28",
-        "brier": 0.2173
+        "brier": 0.2166
       },
       "lechat": {
-        "n": 4,
+        "n": 5,
         "right": 2,
-        "called": 4,
+        "called": 5,
         "since": "2026-12-07",
-        "brier": 0.2599
+        "brier": 0.262
       }
     },
     "BTC": {
       "chatgpt": {
-        "n": 34,
-        "right": 19,
-        "called": 34,
+        "n": 35,
+        "right": 20,
+        "called": 35,
         "since": "2026-10-19",
-        "brier": 0.2371
+        "brier": 0.2358
       },
       "claude": {
         "n": 30,
@@ -21378,25 +21378,25 @@
         "brier": 0.2263
       },
       "gemini": {
-        "n": 33,
+        "n": 34,
         "right": 14,
-        "called": 33,
+        "called": 34,
         "since": "2026-10-19",
-        "brier": 0.259
+        "brier": 0.2591
       },
       "grok": {
-        "n": 35,
-        "right": 15,
-        "called": 35,
+        "n": 36,
+        "right": 16,
+        "called": 36,
         "since": "2026-10-19",
-        "brier": 0.256
+        "brier": 0.2531
       },
       "kimi": {
-        "n": 30,
+        "n": 31,
         "right": 15,
-        "called": 30,
+        "called": 31,
         "since": "2026-10-19",
-        "brier": 0.2604
+        "brier": 0.2608
       },
       "mimo": {
         "n": 30,
@@ -21406,25 +21406,25 @@
         "brier": 0.251
       },
       "stepfun": {
-        "n": 27,
+        "n": 28,
         "right": 13,
-        "called": 27,
+        "called": 28,
         "since": "2026-10-20",
-        "brier": 0.2642
+        "brier": 0.264
       },
       "wenxin": {
-        "n": 19,
-        "right": 8,
-        "called": 19,
+        "n": 20,
+        "right": 9,
+        "called": 20,
         "since": "2026-10-20",
-        "brier": 0.2663
+        "brier": 0.2631
       },
       "zai": {
-        "n": 30,
-        "right": 15,
-        "called": 30,
+        "n": 31,
+        "right": 16,
+        "called": 31,
         "since": "2026-10-21",
-        "brier": 0.2461
+        "brier": 0.2447
       },
       "meta": {
         "n": 29,
@@ -21434,18 +21434,18 @@
         "brier": 0.2522
       },
       "qwen": {
-        "n": 25,
-        "right": 14,
-        "called": 25,
+        "n": 26,
+        "right": 15,
+        "called": 26,
         "since": "2026-10-26",
-        "brier": 0.2416
+        "brier": 0.2412
       },
       "nemotron": {
-        "n": 19,
-        "right": 10,
-        "called": 19,
+        "n": 20,
+        "right": 11,
+        "called": 20,
         "since": "2026-10-28",
-        "brier": 0.2447
+        "brier": 0.2405
       },
       "nova": {
         "n": 23,
@@ -21455,27 +21455,27 @@
         "brier": 0.2499
       },
       "lechat": {
-        "n": 4,
+        "n": 5,
         "right": 2,
-        "called": 4,
+        "called": 5,
         "since": "2026-12-07",
-        "brier": 0.2602
+        "brier": 0.2622
       }
     },
     "DJI": {
       "chatgpt": {
-        "n": 32,
+        "n": 33,
         "right": 16,
-        "called": 32,
+        "called": 33,
         "since": "2026-10-20",
-        "brier": 0.241
+        "brier": 0.2435
       },
       "gemini": {
-        "n": 34,
+        "n": 35,
         "right": 16,
-        "called": 34,
+        "called": 35,
         "since": "2026-10-20",
-        "brier": 0.2514
+        "brier": 0.2535
       },
       "meta": {
         "n": 30,
@@ -21485,18 +21485,18 @@
         "brier": 0.2563
       },
       "stepfun": {
-        "n": 26,
+        "n": 27,
         "right": 12,
-        "called": 26,
+        "called": 27,
         "since": "2026-10-20",
-        "brier": 0.2489
+        "brier": 0.2534
       },
       "wenxin": {
-        "n": 21,
+        "n": 22,
         "right": 9,
-        "called": 21,
+        "called": 22,
         "since": "2026-10-20",
-        "brier": 0.2598
+        "brier": 0.2644
       },
       "deepseek": {
         "n": 25,
@@ -21506,11 +21506,11 @@
         "brier": 0.2435
       },
       "grok": {
-        "n": 32,
+        "n": 33,
         "right": 16,
-        "called": 32,
+        "called": 33,
         "since": "2026-10-21",
-        "brier": 0.2395
+        "brier": 0.2443
       },
       "mimo": {
         "n": 28,
@@ -21520,11 +21520,11 @@
         "brier": 0.2586
       },
       "zai": {
-        "n": 29,
+        "n": 30,
         "right": 12,
-        "called": 29,
+        "called": 30,
         "since": "2026-10-21",
-        "brier": 0.2575
+        "brier": 0.2586
       },
       "claude": {
         "n": 27,
@@ -21534,39 +21534,39 @@
         "brier": 0.2484
       },
       "kimi": {
-        "n": 30,
+        "n": 31,
         "right": 13,
-        "called": 30,
+        "called": 31,
         "since": "2026-10-23",
-        "brier": 0.2616
+        "brier": 0.2625
       },
       "nemotron": {
-        "n": 26,
+        "n": 27,
         "right": 11,
-        "called": 26,
+        "called": 27,
         "since": "2026-10-23",
-        "brier": 0.261
+        "brier": 0.2618
       },
       "qwen": {
-        "n": 24,
+        "n": 25,
         "right": 10,
-        "called": 24,
+        "called": 25,
         "since": "2026-10-26",
-        "brier": 0.2783
+        "brier": 0.278
       },
       "nova": {
-        "n": 19,
-        "right": 14,
-        "called": 19,
+        "n": 20,
+        "right": 15,
+        "called": 20,
         "since": "2026-10-29",
-        "brier": 0.2379
+        "brier": 0.2375
       },
       "lechat": {
-        "n": 5,
+        "n": 6,
         "right": 3,
-        "called": 5,
+        "called": 6,
         "since": "2026-12-07",
-        "brier": 0.2398
+        "brier": 0.2559
       }
     }
   },
@@ -21577,40 +21577,19 @@
         "name": "Z.ai",
         "side": "CN",
         "model": "GLM-5.3",
-        "n": 341,
-        "days": 32,
+        "n": 353,
+        "days": 33,
         "ranked": true,
-        "dir_pct": 58.1,
-        "brier": 0.2453,
+        "dir_pct": 57.5,
+        "brier": 0.2457,
         "consensus_brier": null,
         "stars": null,
         "stability": null,
         "worst_month_pct": null,
         "portfolio": {
-          "value": 94509.7,
-          "ret_pct": -5.49,
-          "sp500_ret_pct": -8.119,
-          "hold_ret_pct": null
-        }
-      },
-      {
-        "seat": "stepfun",
-        "name": "Step 5 Preview",
-        "side": "CN",
-        "model": "Step 5 Preview",
-        "n": 340,
-        "days": 35,
-        "ranked": true,
-        "dir_pct": 57.1,
-        "brier": 0.2456,
-        "consensus_brier": null,
-        "stars": null,
-        "stability": null,
-        "worst_month_pct": null,
-        "portfolio": {
-          "value": 97315.37,
-          "ret_pct": -2.685,
-          "sp500_ret_pct": -8.119,
+          "value": 93706.28,
+          "ret_pct": -6.294,
+          "sp500_ret_pct": -9.143,
           "hold_ret_pct": null
         }
       },
@@ -21619,19 +21598,40 @@
         "name": "Grok",
         "side": "US",
         "model": "Grok 4.7",
-        "n": 421,
-        "days": 39,
+        "n": 433,
+        "days": 40,
         "ranked": true,
-        "dir_pct": 56.8,
-        "brier": 0.2427,
+        "dir_pct": 56.4,
+        "brier": 0.2432,
         "consensus_brier": null,
         "stars": null,
         "stability": null,
         "worst_month_pct": null,
         "portfolio": {
-          "value": 93135.91,
-          "ret_pct": -6.864,
-          "sp500_ret_pct": -8.119,
+          "value": 92933.92,
+          "ret_pct": -7.066,
+          "sp500_ret_pct": -9.143,
+          "hold_ret_pct": null
+        }
+      },
+      {
+        "seat": "stepfun",
+        "name": "Step 5 Preview",
+        "side": "CN",
+        "model": "Step 5 Preview",
+        "n": 352,
+        "days": 36,
+        "ranked": true,
+        "dir_pct": 56,
+        "brier": 0.2469,
+        "consensus_brier": null,
+        "stars": null,
+        "stability": null,
+        "worst_month_pct": null,
+        "portfolio": {
+          "value": 96999.27,
+          "ret_pct": -3.001,
+          "sp500_ret_pct": -9.143,
           "hold_ret_pct": null
         }
       },
@@ -21650,9 +21650,9 @@
         "stability": null,
         "worst_month_pct": null,
         "portfolio": {
-          "value": 93139.64,
-          "ret_pct": -6.86,
-          "sp500_ret_pct": -8.119,
+          "value": 92586.85,
+          "ret_pct": -7.413,
+          "sp500_ret_pct": -9.143,
           "hold_ret_pct": null
         }
       },
@@ -21671,9 +21671,9 @@
         "stability": null,
         "worst_month_pct": null,
         "portfolio": {
-          "value": 101221.16,
-          "ret_pct": 1.221,
-          "sp500_ret_pct": -8.119,
+          "value": 101543.36,
+          "ret_pct": 1.543,
+          "sp500_ret_pct": -9.143,
           "hold_ret_pct": null
         }
       },
@@ -21692,30 +21692,9 @@
         "stability": null,
         "worst_month_pct": null,
         "portfolio": {
-          "value": 92353.17,
-          "ret_pct": -7.647,
-          "sp500_ret_pct": -8.119,
-          "hold_ret_pct": null
-        }
-      },
-      {
-        "seat": "lechat",
-        "name": "Mistral",
-        "side": "EU",
-        "model": "Mistral Large 4 or Medium 3.5",
-        "n": 52,
-        "days": 5,
-        "ranked": false,
-        "dir_pct": 53.8,
-        "brier": 0.2533,
-        "consensus_brier": null,
-        "stars": null,
-        "stability": null,
-        "worst_month_pct": null,
-        "portfolio": {
-          "value": 100244.37,
-          "ret_pct": 0.244,
-          "sp500_ret_pct": -8.119,
+          "value": 92159.45,
+          "ret_pct": -7.841,
+          "sp500_ret_pct": -9.143,
           "hold_ret_pct": null
         }
       },
@@ -21724,19 +21703,19 @@
         "name": "Qwen",
         "side": "CN",
         "model": "Qwen3.8-Max",
-        "n": 314,
-        "days": 32,
+        "n": 325,
+        "days": 33,
         "ranked": true,
-        "dir_pct": 53.8,
-        "brier": 0.2607,
+        "dir_pct": 52.9,
+        "brier": 0.2612,
         "consensus_brier": null,
         "stars": null,
         "stability": null,
         "worst_month_pct": null,
         "portfolio": {
-          "value": 91394.55,
-          "ret_pct": -8.605,
-          "sp500_ret_pct": -8.119,
+          "value": 91529.19,
+          "ret_pct": -8.471,
+          "sp500_ret_pct": -9.143,
           "hold_ret_pct": null
         }
       },
@@ -21744,41 +21723,20 @@
         "seat": "chatgpt",
         "name": "ChatGPT",
         "side": "US",
-        "model": "GPT-6.1 Sol",
-        "n": 404,
-        "days": 37,
+        "model": "GPT-6",
+        "n": 416,
+        "days": 38,
         "ranked": true,
-        "dir_pct": 53,
-        "brier": 0.2472,
+        "dir_pct": 52.6,
+        "brier": 0.2477,
         "consensus_brier": null,
         "stars": null,
         "stability": null,
         "worst_month_pct": null,
         "portfolio": {
-          "value": 95258.76,
-          "ret_pct": -4.741,
-          "sp500_ret_pct": -8.119,
-          "hold_ret_pct": null
-        }
-      },
-      {
-        "seat": "kimi",
-        "name": "Kimi",
-        "side": "CN",
-        "model": "Kimi K3",
-        "n": 366,
-        "days": 35,
-        "ranked": true,
-        "dir_pct": 51.4,
-        "brier": 0.2521,
-        "consensus_brier": null,
-        "stars": null,
-        "stability": null,
-        "worst_month_pct": null,
-        "portfolio": {
-          "value": 94057.67,
-          "ret_pct": -5.942,
-          "sp500_ret_pct": -8.119,
+          "value": 95056.53,
+          "ret_pct": -4.943,
+          "sp500_ret_pct": -9.143,
           "hold_ret_pct": null
         }
       },
@@ -21797,30 +21755,30 @@
         "stability": null,
         "worst_month_pct": null,
         "portfolio": {
-          "value": 96892.78,
-          "ret_pct": -3.107,
-          "sp500_ret_pct": -8.119,
+          "value": 96546.66,
+          "ret_pct": -3.453,
+          "sp500_ret_pct": -9.143,
           "hold_ret_pct": null
         }
       },
       {
-        "seat": "nemotron",
-        "name": "Nemotron + Mercury (поиск)",
-        "side": "US",
-        "model": "Nemotron 3 Ultra",
-        "n": 325,
-        "days": 34,
+        "seat": "kimi",
+        "name": "Kimi",
+        "side": "CN",
+        "model": "Kimi K3",
+        "n": 378,
+        "days": 36,
         "ranked": true,
         "dir_pct": 50.5,
-        "brier": 0.255,
+        "brier": 0.2529,
         "consensus_brier": null,
         "stars": null,
         "stability": null,
         "worst_month_pct": null,
         "portfolio": {
-          "value": 96004.17,
-          "ret_pct": -3.996,
-          "sp500_ret_pct": -8.119,
+          "value": 93263.82,
+          "ret_pct": -6.736,
+          "sp500_ret_pct": -9.143,
           "hold_ret_pct": null
         }
       },
@@ -21829,40 +21787,40 @@
         "name": "Amazon Nova",
         "side": "US",
         "model": "Amazon Nova",
-        "n": 307,
-        "days": 32,
+        "n": 316,
+        "days": 33,
         "ranked": true,
-        "dir_pct": 50.2,
-        "brier": 0.259,
+        "dir_pct": 50,
+        "brier": 0.2589,
         "consensus_brier": null,
         "stars": null,
         "stability": null,
         "worst_month_pct": null,
         "portfolio": {
-          "value": 85436.63,
-          "ret_pct": -14.563,
-          "sp500_ret_pct": -8.119,
+          "value": 84152.63,
+          "ret_pct": -15.847,
+          "sp500_ret_pct": -9.143,
           "hold_ret_pct": null
         }
       },
       {
-        "seat": "gemini",
-        "name": "Gemini",
+        "seat": "nemotron",
+        "name": "Nemotron + Mercury (поиск)",
         "side": "US",
-        "model": "Gemini 4 Argon",
-        "n": 413,
-        "days": 38,
+        "model": "Nemotron 3 Ultra",
+        "n": 337,
+        "days": 35,
         "ranked": true,
         "dir_pct": 49.9,
-        "brier": 0.2494,
+        "brier": 0.2556,
         "consensus_brier": null,
         "stars": null,
         "stability": null,
         "worst_month_pct": null,
         "portfolio": {
-          "value": 90432.42,
-          "ret_pct": -9.568,
-          "sp500_ret_pct": -8.119,
+          "value": 95058.19,
+          "ret_pct": -4.942,
+          "sp500_ret_pct": -9.143,
           "hold_ret_pct": null
         }
       },
@@ -21871,19 +21829,61 @@
         "name": "Wenxin (文心, Baidu; ERNIE)",
         "side": "CN",
         "model": "ERNIE 5.1",
-        "n": 262,
-        "days": 25,
+        "n": 274,
+        "days": 26,
         "ranked": true,
-        "dir_pct": 49.6,
-        "brier": 0.2625,
+        "dir_pct": 49.3,
+        "brier": 0.2634,
         "consensus_brier": null,
         "stars": null,
         "stability": null,
         "worst_month_pct": null,
         "portfolio": {
-          "value": 87295.2,
-          "ret_pct": -12.705,
-          "sp500_ret_pct": -8.119,
+          "value": 87052.51,
+          "ret_pct": -12.947,
+          "sp500_ret_pct": -9.143,
+          "hold_ret_pct": null
+        }
+      },
+      {
+        "seat": "gemini",
+        "name": "Gemini",
+        "side": "US",
+        "model": "Gemini 4 Argon",
+        "n": 425,
+        "days": 39,
+        "ranked": true,
+        "dir_pct": 49.2,
+        "brier": 0.2502,
+        "consensus_brier": null,
+        "stars": null,
+        "stability": null,
+        "worst_month_pct": null,
+        "portfolio": {
+          "value": 89467.33,
+          "ret_pct": -10.533,
+          "sp500_ret_pct": -9.143,
+          "hold_ret_pct": null
+        }
+      },
+      {
+        "seat": "lechat",
+        "name": "Mistral",
+        "side": "EU",
+        "model": "Mistral Large 4 or Medium 3.5",
+        "n": 63,
+        "days": 6,
+        "ranked": false,
+        "dir_pct": 47.6,
+        "brier": 0.2604,
+        "consensus_brier": null,
+        "stars": null,
+        "stability": null,
+        "worst_month_pct": null,
+        "portfolio": {
+          "value": 100018.68,
+          "ret_pct": 0.019,
+          "sp500_ret_pct": -9.143,
           "hold_ret_pct": null
         }
       }
@@ -21892,26 +21892,26 @@
       {
         "seat": "meta",
         "name": "Meta AI",
-        "n": 323,
-        "nb": 329,
-        "dir_pct": 57.6,
-        "brier": 0.2475
+        "n": 334,
+        "nb": 340,
+        "dir_pct": 56.9,
+        "brier": 0.2482
       },
       {
         "seat": "chatgpt",
         "name": "ChatGPT",
-        "n": 366,
-        "nb": 367,
-        "dir_pct": 55.7,
-        "brier": 0.2481
+        "n": 376,
+        "nb": 377,
+        "dir_pct": 55.6,
+        "brier": 0.2485
       },
       {
         "seat": "mimo",
         "name": "MiMo (Xiaomi)",
-        "n": 316,
-        "nb": 333,
-        "dir_pct": 52.2,
-        "brier": 0.2487
+        "n": 326,
+        "nb": 343,
+        "dir_pct": 51.8,
+        "brier": 0.2492
       },
       {
         "seat": "wenxin",
@@ -21924,82 +21924,90 @@
       {
         "seat": "grok",
         "name": "Grok",
-        "n": 377,
-        "nb": 389,
-        "dir_pct": 51.7,
-        "brier": 0.2503
+        "n": 387,
+        "nb": 399,
+        "dir_pct": 51.2,
+        "brier": 0.2509
       },
       {
         "seat": "stepfun",
         "name": "Step 5 Preview",
-        "n": 307,
-        "nb": 341,
-        "dir_pct": 52.8,
-        "brier": 0.2505
+        "n": 317,
+        "nb": 351,
+        "dir_pct": 51.7,
+        "brier": 0.2517
       },
       {
         "seat": "deepseek",
         "name": "DeepSeek",
-        "n": 308,
-        "nb": 319,
-        "dir_pct": 50.6,
-        "brier": 0.2513
+        "n": 318,
+        "nb": 329,
+        "dir_pct": 50.3,
+        "brier": 0.252
       },
       {
         "seat": "claude",
         "name": "Claude",
-        "n": 353,
-        "nb": 390,
-        "dir_pct": 46.7,
-        "brier": 0.2523
+        "n": 363,
+        "nb": 400,
+        "dir_pct": 46.6,
+        "brier": 0.2525
       },
       {
         "seat": "gemini",
         "name": "Gemini",
-        "n": 374,
-        "nb": 378,
-        "dir_pct": 52.7,
-        "brier": 0.2535
+        "n": 384,
+        "nb": 388,
+        "dir_pct": 51.8,
+        "brier": 0.2544
       },
       {
         "seat": "zai",
         "name": "Z.ai",
-        "n": 299,
-        "nb": 310,
-        "dir_pct": 48.5,
-        "brier": 0.2571
+        "n": 309,
+        "nb": 320,
+        "dir_pct": 47.6,
+        "brier": 0.2586
+      },
+      {
+        "seat": "lechat",
+        "name": "Mistral",
+        "n": 9,
+        "nb": 10,
+        "dir_pct": 44.4,
+        "brier": 0.2622
       },
       {
         "seat": "kimi",
         "name": "Kimi",
-        "n": 336,
-        "nb": 349,
-        "dir_pct": 42.6,
-        "brier": 0.2655
+        "n": 346,
+        "nb": 359,
+        "dir_pct": 41.9,
+        "brier": 0.266
       },
       {
         "seat": "nemotron",
         "name": "Nemotron + Mercury (поиск)",
-        "n": 287,
-        "nb": 331,
-        "dir_pct": 42.9,
-        "brier": 0.2679
+        "n": 294,
+        "nb": 342,
+        "dir_pct": 42.5,
+        "brier": 0.2677
       },
       {
         "seat": "qwen",
         "name": "Qwen",
-        "n": 294,
-        "nb": 313,
-        "dir_pct": 46.9,
-        "brier": 0.2757
+        "n": 304,
+        "nb": 323,
+        "dir_pct": 47,
+        "brier": 0.2759
       },
       {
         "seat": "nova",
         "name": "Amazon Nova",
-        "n": 257,
-        "nb": 310,
-        "dir_pct": 41.6,
-        "brier": 0.2905
+        "n": 268,
+        "nb": 321,
+        "dir_pct": 41.8,
+        "brier": 0.2901
       }
     ],
     "1m": [
@@ -22119,58 +22127,58 @@
   },
   "lines_hit": {
     "chatgpt": {
-      "t": 553,
-      "tn": 866,
-      "i": 262,
-      "in": 1048
+      "t": 560,
+      "tn": 877,
+      "i": 265,
+      "in": 1060
     },
     "claude": {
-      "t": 551,
-      "tn": 827,
-      "i": 466,
-      "in": 993
+      "t": 557,
+      "tn": 836,
+      "i": 470,
+      "in": 1005
     },
     "deepseek": {
-      "t": 354,
-      "tn": 773,
-      "i": 345,
-      "in": 905
+      "t": 359,
+      "tn": 783,
+      "i": 348,
+      "in": 917
     },
     "gemini": {
-      "t": 489,
-      "tn": 898,
-      "i": 481,
-      "in": 1054
+      "t": 495,
+      "tn": 909,
+      "i": 487,
+      "in": 1066
     },
     "grok": {
-      "t": 506,
-      "tn": 928,
-      "i": 320,
-      "in": 1058
+      "t": 509,
+      "tn": 939,
+      "i": 323,
+      "in": 1070
     },
     "kimi": {
-      "t": 335,
-      "tn": 746,
-      "i": 377,
-      "in": 930
+      "t": 336,
+      "tn": 754,
+      "i": 387,
+      "in": 942
     },
     "mimo": {
-      "t": 376,
-      "tn": 770,
-      "i": 439,
-      "in": 932
+      "t": 383,
+      "tn": 781,
+      "i": 442,
+      "in": 944
     },
     "meta": {
-      "t": 449,
-      "tn": 776,
-      "i": 271,
-      "in": 930
+      "t": 454,
+      "tn": 786,
+      "i": 273,
+      "in": 942
     },
     "stepfun": {
-      "t": 386,
-      "tn": 710,
-      "i": 394,
-      "in": 901
+      "t": 392,
+      "tn": 720,
+      "i": 400,
+      "in": 913
     },
     "wenxin": {
       "t": 229,
@@ -22179,49 +22187,49 @@
       "in": 703
     },
     "zai": {
-      "t": 427,
-      "tn": 768,
-      "i": 341,
-      "in": 874
+      "t": 431,
+      "tn": 779,
+      "i": 346,
+      "in": 886
     },
     "nemotron": {
-      "t": 287,
-      "tn": 622,
-      "i": 462,
-      "in": 801
+      "t": 290,
+      "tn": 629,
+      "i": 468,
+      "in": 808
     },
     "qwen": {
-      "t": 282,
-      "tn": 643,
-      "i": 378,
-      "in": 793
+      "t": 289,
+      "tn": 655,
+      "i": 382,
+      "in": 805
     },
     "nova": {
-      "t": 193,
-      "tn": 623,
-      "i": 381,
-      "in": 728
+      "t": 197,
+      "tn": 634,
+      "i": 389,
+      "in": 739
     },
     "lechat": {
-      "t": 10,
-      "tn": 42,
-      "i": 17,
-      "in": 56
+      "t": 12,
+      "tn": 48,
+      "i": 24,
+      "in": 66
     }
   },
   "usa_cn": {
     "us": {
-      "dir_pct": 53,
-      "brier": 0.2495,
-      "n": 2597
+      "dir_pct": 52.7,
+      "brier": 0.2499,
+      "n": 2654
     },
     "cn": {
-      "dir_pct": 53.8,
-      "brier": 0.2517,
-      "n": 2311
+      "dir_pct": 53.2,
+      "brier": 0.2523,
+      "n": 2370
     }
   },
   "url": "https://top.polyhelper.ai/ai-markets/",
-  "snapshot_id": "00d1f287d4156bb187eb3308ac19549921a9911ea471348de4daa7decf957fe4",
-  "snapshot_run": "2026-12-12-btc"
+  "snapshot_id": "e8d98b764e379dfe55a5dcd26881a1834e9457ac4ae13a55afc7fadc6886473a",
+  "snapshot_run": "2026-12-14-am"
 }
