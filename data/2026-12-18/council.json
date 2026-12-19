@@ -2,16 +2,16 @@
   "schema": 1,
   "kind": "council",
   "lang": "en",
-  "generated_at": "2026-12-18T17:44:54Z",
+  "generated_at": "2026-12-19T18:52:42Z",
   "issue": "2026-12-18",
   "run_id": "2026-12-18-am",
   "tz": "America/New_York",
-  "next_at": "2026-12-19T14:12:00Z",
+  "next_at": "2026-12-20T22:15:00Z",
   "next_issue": {
-    "kind": "btc_weekend",
-    "label": "the weekend issue: Bitcoin"
+    "kind": "radar",
+    "label": "the Sunday issue: the week’s radar"
   },
-  "status": "morning",
+  "status": "scored",
   "pinned": true,
   "cut": false,
   "gate": {
@@ -26,6 +26,13 @@
     "hash": "86ead75034bb7d48ca07b4b5af113fc9afd7f2c1e139616b6ef7999974f6b94b",
     "proof": "https://trends.polyhelper.ai/markets/proof/2026-12-18/",
     "ots": "https://trends.polyhelper.ai/markets/proof/2026-12-18/140757Z.txt.ots"
+  },
+  "decision": {
+    "k": 14,
+    "n": 15,
+    "sealed_by": "2026-12-18T14:32:00Z",
+    "first_shown_at": "2026-12-18T17:00:57Z",
+    "changes": {}
   },
   "modes_note": "Each model is listed with the mode named next to it; the model and mode of each day’s answer are sealed with the answer in the book: GPT-6.1 Sol — reasoning.effort: xhigh · web search; Claude Opus 5.5 — effort: max · web search; Gemini 4 Argon — thinking_level: high · Google Search grounding; Grok 4.7 — reasoning_effort: xhigh · web search; Muse Spark 1.3 — reasoning: on · search grounding; Nemotron 3 Ultra — enable_thinking: true · effort: high; Amazon Nova — maxReasoningEffort: high; DeepSeek V4.1 — thinking: enabled · reasoning_effort: high · web search; Qwen3.8-Max — enable_thinking: true · web search; Kimi K3 — reasoning_effort: max · web search; GLM-5.3 — thinking: enabled · web search; ERNIE 5.1 — web search; Step 5 Preview — reasoning_effort: high · web search; MiMo-V2.6-Pro — thinking: enabled · web search; Mistral Large 4 or Medium 3.5 — Think (reasoning) · web search.",
   "modes": [
@@ -156,7 +163,7 @@
   ],
   "free_asset": "VIX",
   "quotes": {
-    "as_of": "2026-12-18T17:43:26Z",
+    "as_of": "2026-12-19T18:51:21Z",
     "delay_min": 15,
     "source": "yahoo|kraken",
     "live_url": "https://polyhelper-trends-votes.vadymchernets.workers.dev/quotes"
@@ -194,10 +201,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 7293.02,
-        "chg_day_pct": 1.34,
-        "chg_since_seal_pct": 1.34,
-        "at": "2026-12-18T17:43:25Z",
+        "price": 7301.33,
+        "chg_day_pct": 1.455,
+        "chg_since_seal_pct": 1.455,
+        "at": "2026-12-18T21:40:32Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -1601,10 +1608,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 27716.525,
-        "chg_day_pct": 1.132,
-        "chg_since_seal_pct": 1.132,
-        "at": "2026-12-18T17:43:22Z",
+        "price": 27826.762,
+        "chg_day_pct": 1.534,
+        "chg_since_seal_pct": 1.534,
+        "at": "2026-12-18T22:15:59Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -3007,10 +3014,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 49674.64,
-        "chg_day_pct": 1.431,
-        "chg_since_seal_pct": 1.431,
-        "at": "2026-12-18T17:43:25Z",
+        "price": 49574.63,
+        "chg_day_pct": 1.227,
+        "chg_since_seal_pct": 1.227,
+        "at": "2026-12-18T21:40:41Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -4403,10 +4410,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 10145.249,
-        "chg_day_pct": -0.342,
-        "chg_since_seal_pct": -0.342,
-        "at": "2026-12-18T17:43:24Z",
+        "price": 10194.412,
+        "chg_day_pct": 0.142,
+        "chg_since_seal_pct": 0.141,
+        "at": "2026-12-18T22:15:59Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -5800,10 +5807,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 4.9849997,
-        "chg_day_pct": 0.282,
-        "chg_since_seal_pct": 0.282,
-        "at": "2026-12-18T17:28:24Z",
+        "price": 4.979,
+        "chg_day_pct": 0.161,
+        "chg_since_seal_pct": 0.161,
+        "at": "2026-12-18T19:59:54Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -7200,10 +7207,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 106.341,
-        "chg_day_pct": 0.279,
-        "chg_since_seal_pct": 0.214,
-        "at": "2026-12-18T17:33:24Z",
+        "price": 106.441,
+        "chg_day_pct": 0.14,
+        "chg_since_seal_pct": 0.308,
+        "at": "2026-12-18T21:59:58Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -8597,10 +8604,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 17.88,
-        "chg_day_pct": -12.267,
-        "chg_since_seal_pct": -14.245,
-        "at": "2026-12-18T17:28:16Z",
+        "price": 17.39,
+        "chg_day_pct": -14.671,
+        "chg_since_seal_pct": -16.595,
+        "at": "2026-12-18T21:15:01Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -9987,10 +9994,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 3662.9,
-        "chg_day_pct": -1.92,
-        "chg_since_seal_pct": -0.18,
-        "at": "2026-12-18T17:33:23Z",
+        "price": 3677.9,
+        "chg_day_pct": -1.518,
+        "chg_since_seal_pct": 0.229,
+        "at": "2026-12-18T21:59:56Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -11389,10 +11396,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 81.14,
-        "chg_day_pct": 0.284,
-        "chg_since_seal_pct": 1.21,
-        "at": "2026-12-18T17:33:21Z",
+        "price": 80.69,
+        "chg_day_pct": -0.272,
+        "chg_since_seal_pct": 0.649,
+        "at": "2026-12-18T21:59:53Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -12794,10 +12801,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 88.14,
-        "chg_day_pct": 0.49,
-        "chg_since_seal_pct": 1.159,
-        "at": "2026-12-18T17:32:39Z",
+        "price": 87.8,
+        "chg_day_pct": 0.103,
+        "chg_since_seal_pct": 0.769,
+        "at": "2026-12-18T21:59:30Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -14195,10 +14202,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 5.451,
-        "chg_day_pct": -0.556,
-        "chg_since_seal_pct": 0.055,
-        "at": "2026-12-18T17:33:19Z",
+        "price": 5.45,
+        "chg_day_pct": -0.566,
+        "chg_since_seal_pct": 0.037,
+        "at": "2026-12-18T21:59:45Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -15586,10 +15593,10 @@
         "source": "kraken"
       },
       "now": {
-        "price": 45630.2,
-        "chg_day_pct": -1.307,
-        "chg_since_seal_pct": 2.758,
-        "at": "2026-12-18T17:43:26Z",
+        "price": 46855.4,
+        "chg_day_pct": 2.394,
+        "chg_since_seal_pct": 5.518,
+        "at": "2026-12-19T18:51:21Z",
         "stale": false,
         "source": "kraken",
         "delay_min": 0
@@ -16947,7 +16954,2115 @@
       "yesterday": null
     }
   ],
-  "evening": null,
+  "evening": {
+    "at": "2026-12-18T23:11:07Z",
+    "rows": [
+      {
+        "asset": "SPX",
+        "minority_right": true,
+        "price_check": {
+          "source2": "cnbc",
+          "status": "ok",
+          "diff_pct": -0.0048,
+          "tol_pct": 0.1,
+          "ref_diff_pct": 0,
+          "accepted": {
+            "p0": 7203.47021484375,
+            "p1": 7301.330078125,
+            "outcome": 1,
+            "noise": 0.06425167186048589,
+            "late_ref": {
+              "nova": 7193.7001953125,
+              "wenxin": 7193.7001953125,
+              "nemotron": 7193.7001953125
+            },
+            "late_outcome": {
+              "nova": 1,
+              "wenxin": 1,
+              "nemotron": 1
+            }
+          }
+        },
+        "1d": {
+          "expected": "down",
+          "ref": 7203.47021484375,
+          "close": 7301.330078125,
+          "close_at": "2026-12-18T21:00:00Z",
+          "close_final": true,
+          "actual_pct": 1.359,
+          "draw": false,
+          "right": 8,
+          "of": 14,
+          "closest": "nova",
+          "p": {
+            "chatgpt": [
+              44,
+              1
+            ],
+            "qwen": [
+              45,
+              1
+            ],
+            "claude": [
+              53,
+              1
+            ],
+            "stepfun": [
+              55,
+              1
+            ],
+            "kimi": [
+              45,
+              1
+            ],
+            "lechat": [
+              52,
+              1
+            ],
+            "mimo": [
+              38,
+              1
+            ],
+            "zai": [
+              52,
+              1
+            ],
+            "grok": [
+              55,
+              1
+            ],
+            "nova": [
+              55,
+              1
+            ],
+            "wenxin": [
+              62,
+              1
+            ],
+            "meta": [
+              42,
+              1
+            ],
+            "nemotron": [
+              52,
+              1
+            ],
+            "gemini": [
+              48,
+              1
+            ]
+          },
+          "noise": 0.0643,
+          "cw": 48,
+          "pall": {
+            "chatgpt": [
+              44,
+              1
+            ],
+            "qwen": [
+              45,
+              1
+            ],
+            "claude": [
+              53,
+              1
+            ],
+            "stepfun": [
+              55,
+              1
+            ],
+            "kimi": [
+              45,
+              1
+            ],
+            "lechat": [
+              52,
+              1
+            ],
+            "mimo": [
+              38,
+              1
+            ],
+            "zai": [
+              52,
+              1
+            ],
+            "grok": [
+              55,
+              1
+            ],
+            "nova": [
+              55,
+              1
+            ],
+            "wenxin": [
+              62,
+              1
+            ],
+            "meta": [
+              42,
+              1
+            ],
+            "nemotron": [
+              52,
+              1
+            ],
+            "gemini": [
+              48,
+              1
+            ]
+          },
+          "late_ref": {
+            "nova": 7193.7001953125,
+            "wenxin": 7193.7001953125,
+            "nemotron": 7193.7001953125
+          }
+        }
+      },
+      {
+        "asset": "NDX",
+        "minority_right": true,
+        "price_check": {
+          "source2": "cnbc",
+          "status": "ok",
+          "diff_pct": 0,
+          "tol_pct": 0.1,
+          "ref_diff_pct": 0.0351,
+          "accepted": {
+            "p0": 27344.869140625,
+            "p1": 27826.76171875,
+            "outcome": 1,
+            "noise": 0.08730552516862428,
+            "late_ref": {
+              "nova": 27293.138671875,
+              "wenxin": 27293.138671875,
+              "nemotron": 27293.138671875
+            },
+            "late_outcome": {
+              "nova": 1,
+              "wenxin": 1,
+              "nemotron": 1
+            }
+          }
+        },
+        "1d": {
+          "expected": "down",
+          "ref": 27344.869140625,
+          "close": 27826.76171875,
+          "close_at": "2026-12-18T21:00:00Z",
+          "close_final": true,
+          "actual_pct": 1.762,
+          "draw": false,
+          "right": 2,
+          "of": 13,
+          "closest": "nova",
+          "p": {
+            "chatgpt": [
+              40,
+              1
+            ],
+            "qwen": [
+              40,
+              1
+            ],
+            "claude": [
+              51,
+              1
+            ],
+            "stepfun": [
+              44,
+              1
+            ],
+            "kimi": [
+              42,
+              1
+            ],
+            "mimo": [
+              33,
+              1
+            ],
+            "zai": [
+              46,
+              1
+            ],
+            "grok": [
+              46,
+              1
+            ],
+            "nova": [
+              65,
+              1
+            ],
+            "wenxin": [
+              48,
+              1
+            ],
+            "meta": [
+              38,
+              1
+            ],
+            "nemotron": [
+              48,
+              1
+            ],
+            "gemini": [
+              44,
+              1
+            ]
+          },
+          "noise": 0.0873,
+          "cw": 43,
+          "p50": {
+            "lechat": [
+              50,
+              1
+            ]
+          },
+          "pall": {
+            "chatgpt": [
+              40,
+              1
+            ],
+            "qwen": [
+              40,
+              1
+            ],
+            "claude": [
+              51,
+              1
+            ],
+            "stepfun": [
+              44,
+              1
+            ],
+            "kimi": [
+              42,
+              1
+            ],
+            "lechat": [
+              50,
+              1
+            ],
+            "mimo": [
+              33,
+              1
+            ],
+            "zai": [
+              46,
+              1
+            ],
+            "grok": [
+              46,
+              1
+            ],
+            "nova": [
+              65,
+              1
+            ],
+            "wenxin": [
+              48,
+              1
+            ],
+            "meta": [
+              38,
+              1
+            ],
+            "nemotron": [
+              48,
+              1
+            ],
+            "gemini": [
+              44,
+              1
+            ]
+          },
+          "late_ref": {
+            "nova": 27293.138671875,
+            "wenxin": 27293.138671875,
+            "nemotron": 27293.138671875
+          }
+        }
+      },
+      {
+        "asset": "DJI",
+        "price_check": {
+          "source2": "cnbc",
+          "status": "ok",
+          "diff_pct": -0.0011,
+          "tol_pct": 0.1,
+          "ref_diff_pct": 0,
+          "accepted": {
+            "p0": 49197.23828125,
+            "p1": 49574.62890625,
+            "outcome": 1,
+            "noise": 0.055957508938485445,
+            "late_ref": {
+              "nova": 49104.19140625,
+              "wenxin": 49104.19140625,
+              "nemotron": 49104.19140625
+            },
+            "late_outcome": {
+              "nova": 1,
+              "wenxin": 1,
+              "nemotron": 1
+            }
+          }
+        },
+        "1d": {
+          "expected": "up",
+          "ref": 49197.23828125,
+          "close": 49574.62890625,
+          "close_at": "2026-12-18T21:00:00Z",
+          "close_final": true,
+          "actual_pct": 0.767,
+          "draw": false,
+          "right": 12,
+          "of": 14,
+          "closest": "lechat",
+          "p": {
+            "chatgpt": [
+              53,
+              1
+            ],
+            "qwen": [
+              45,
+              1
+            ],
+            "claude": [
+              54,
+              1
+            ],
+            "stepfun": [
+              52,
+              1
+            ],
+            "kimi": [
+              52,
+              1
+            ],
+            "lechat": [
+              52,
+              1
+            ],
+            "mimo": [
+              45,
+              1
+            ],
+            "zai": [
+              53,
+              1
+            ],
+            "grok": [
+              57,
+              1
+            ],
+            "nova": [
+              51,
+              1
+            ],
+            "wenxin": [
+              52,
+              1
+            ],
+            "meta": [
+              52,
+              1
+            ],
+            "nemotron": [
+              54,
+              1
+            ],
+            "gemini": [
+              53,
+              1
+            ]
+          },
+          "noise": 0.056,
+          "cw": 52,
+          "pall": {
+            "chatgpt": [
+              53,
+              1
+            ],
+            "qwen": [
+              45,
+              1
+            ],
+            "claude": [
+              54,
+              1
+            ],
+            "stepfun": [
+              52,
+              1
+            ],
+            "kimi": [
+              52,
+              1
+            ],
+            "lechat": [
+              52,
+              1
+            ],
+            "mimo": [
+              45,
+              1
+            ],
+            "zai": [
+              53,
+              1
+            ],
+            "grok": [
+              57,
+              1
+            ],
+            "nova": [
+              51,
+              1
+            ],
+            "wenxin": [
+              52,
+              1
+            ],
+            "meta": [
+              52,
+              1
+            ],
+            "nemotron": [
+              54,
+              1
+            ],
+            "gemini": [
+              53,
+              1
+            ]
+          },
+          "late_ref": {
+            "nova": 49104.19140625,
+            "wenxin": 49104.19140625,
+            "nemotron": 49104.19140625
+          }
+        }
+      },
+      {
+        "asset": "SOX",
+        "minority_right": true,
+        "price_check": {
+          "source2": "cnbc",
+          "status": "ok",
+          "diff_pct": -0.0003,
+          "tol_pct": 0.1,
+          "ref_diff_pct": 0.0375,
+          "accepted": {
+            "p0": 9987.99609375,
+            "p1": 10194.412109375,
+            "outcome": 1,
+            "noise": 0.16855140177585293,
+            "late_ref": {
+              "nova": 9978.5107421875,
+              "wenxin": 9978.5107421875,
+              "nemotron": 9978.5107421875
+            },
+            "late_outcome": {
+              "nova": 1,
+              "wenxin": 1,
+              "nemotron": 1
+            }
+          }
+        },
+        "1d": {
+          "expected": "down",
+          "ref": 9987.99609375,
+          "close": 10194.412109375,
+          "close_at": "2026-12-18T21:00:00Z",
+          "close_final": true,
+          "actual_pct": 2.067,
+          "draw": false,
+          "right": 2,
+          "of": 14,
+          "closest": "nova",
+          "p": {
+            "chatgpt": [
+              35,
+              1
+            ],
+            "qwen": [
+              40,
+              1
+            ],
+            "claude": [
+              48,
+              1
+            ],
+            "stepfun": [
+              40,
+              1
+            ],
+            "kimi": [
+              38,
+              1
+            ],
+            "lechat": [
+              48,
+              1
+            ],
+            "mimo": [
+              30,
+              1
+            ],
+            "zai": [
+              44,
+              1
+            ],
+            "grok": [
+              34,
+              1
+            ],
+            "nova": [
+              70,
+              1
+            ],
+            "wenxin": [
+              70,
+              1
+            ],
+            "meta": [
+              35,
+              1
+            ],
+            "nemotron": [
+              45,
+              1
+            ],
+            "gemini": [
+              42,
+              1
+            ]
+          },
+          "noise": 0.1686,
+          "cw": 40,
+          "pall": {
+            "chatgpt": [
+              35,
+              1
+            ],
+            "qwen": [
+              40,
+              1
+            ],
+            "claude": [
+              48,
+              1
+            ],
+            "stepfun": [
+              40,
+              1
+            ],
+            "kimi": [
+              38,
+              1
+            ],
+            "lechat": [
+              48,
+              1
+            ],
+            "mimo": [
+              30,
+              1
+            ],
+            "zai": [
+              44,
+              1
+            ],
+            "grok": [
+              34,
+              1
+            ],
+            "nova": [
+              70,
+              1
+            ],
+            "wenxin": [
+              70,
+              1
+            ],
+            "meta": [
+              35,
+              1
+            ],
+            "nemotron": [
+              45,
+              1
+            ],
+            "gemini": [
+              42,
+              1
+            ]
+          },
+          "late_ref": {
+            "nova": 9978.5107421875,
+            "wenxin": 9978.5107421875,
+            "nemotron": 9978.5107421875
+          }
+        }
+      },
+      {
+        "asset": "US10Y",
+        "price_check": {
+          "source2": "cnbc",
+          "status": "ok",
+          "diff_pct": 0,
+          "tol_pct": 0.3,
+          "ref_diff_pct": -0.0401,
+          "accepted": {
+            "p0": 4.980999946594238,
+            "p1": 4.979000091552734,
+            "outcome": null,
+            "noise": 0.04971744567278693,
+            "late_ref": {
+              "nova": 4.980999946594238,
+              "wenxin": 4.980999946594238,
+              "nemotron": 4.980999946594238
+            },
+            "late_outcome": {
+              "nova": null,
+              "wenxin": null,
+              "nemotron": null
+            }
+          }
+        },
+        "1d": {
+          "expected": "up",
+          "ref": 4.980999946594238,
+          "close": 4.979000091552734,
+          "close_at": "2026-12-18T19:59:00Z",
+          "close_final": true,
+          "actual_pct": -0.04,
+          "draw": true,
+          "right": 0,
+          "of": 14,
+          "closest": "claude",
+          "p": {},
+          "noise": 0.0497,
+          "cw": 55,
+          "pall": {
+            "chatgpt": [
+              56,
+              0
+            ],
+            "qwen": [
+              55,
+              0
+            ],
+            "claude": [
+              48,
+              0
+            ],
+            "stepfun": [
+              55,
+              0
+            ],
+            "kimi": [
+              55,
+              0
+            ],
+            "lechat": [
+              55,
+              0
+            ],
+            "mimo": [
+              52,
+              0
+            ],
+            "zai": [
+              60,
+              0
+            ],
+            "grok": [
+              54,
+              0
+            ],
+            "nova": [
+              45,
+              0
+            ],
+            "wenxin": [
+              65,
+              0
+            ],
+            "meta": [
+              56,
+              0
+            ],
+            "nemotron": [
+              53,
+              0
+            ],
+            "gemini": [
+              54,
+              0
+            ]
+          },
+          "late_ref": {
+            "nova": 4.980999946594238,
+            "wenxin": 4.980999946594238,
+            "nemotron": 4.980999946594238
+          }
+        }
+      },
+      {
+        "asset": "DXY",
+        "price_check": {
+          "source2": "cnbc",
+          "status": "ok",
+          "diff_pct": 0.0743,
+          "tol_pct": 0.25,
+          "ref_diff_pct": 0.0113,
+          "accepted": {
+            "p0": 106.30699920654297,
+            "p1": 106.46199798583984,
+            "outcome": 1,
+            "noise": 0.01312775222234587,
+            "late_ref": {
+              "nova": 106.30799865722656,
+              "wenxin": 106.30799865722656,
+              "nemotron": 106.30799865722656
+            },
+            "late_outcome": {
+              "nova": 1,
+              "wenxin": 1,
+              "nemotron": 1
+            }
+          }
+        },
+        "1d": {
+          "expected": "up",
+          "ref": 106.30699920654297,
+          "close": 106.46199798583984,
+          "close_at": "2026-12-18T21:00:00Z",
+          "close_final": true,
+          "actual_pct": 0.146,
+          "draw": false,
+          "right": 12,
+          "of": 13,
+          "closest": "chatgpt",
+          "p": {
+            "chatgpt": [
+              57,
+              1
+            ],
+            "claude": [
+              49,
+              1
+            ],
+            "stepfun": [
+              54,
+              1
+            ],
+            "kimi": [
+              52,
+              1
+            ],
+            "lechat": [
+              52,
+              1
+            ],
+            "mimo": [
+              51,
+              1
+            ],
+            "zai": [
+              55,
+              1
+            ],
+            "grok": [
+              53,
+              1
+            ],
+            "nova": [
+              52,
+              1
+            ],
+            "wenxin": [
+              57,
+              1
+            ],
+            "meta": [
+              55,
+              1
+            ],
+            "nemotron": [
+              51,
+              1
+            ],
+            "gemini": [
+              55,
+              1
+            ]
+          },
+          "noise": 0.0131,
+          "cw": 53,
+          "p50": {
+            "qwen": [
+              50,
+              1
+            ]
+          },
+          "pall": {
+            "chatgpt": [
+              57,
+              1
+            ],
+            "qwen": [
+              50,
+              1
+            ],
+            "claude": [
+              49,
+              1
+            ],
+            "stepfun": [
+              54,
+              1
+            ],
+            "kimi": [
+              52,
+              1
+            ],
+            "lechat": [
+              52,
+              1
+            ],
+            "mimo": [
+              51,
+              1
+            ],
+            "zai": [
+              55,
+              1
+            ],
+            "grok": [
+              53,
+              1
+            ],
+            "nova": [
+              52,
+              1
+            ],
+            "wenxin": [
+              57,
+              1
+            ],
+            "meta": [
+              55,
+              1
+            ],
+            "nemotron": [
+              51,
+              1
+            ],
+            "gemini": [
+              55,
+              1
+            ]
+          },
+          "late_ref": {
+            "nova": 106.30799865722656,
+            "wenxin": 106.30799865722656,
+            "nemotron": 106.30799865722656
+          }
+        }
+      },
+      {
+        "asset": "VIX",
+        "minority_right": true,
+        "price_check": {
+          "source2": "cnbc",
+          "status": "ok",
+          "diff_pct": 0,
+          "tol_pct": 0.5,
+          "ref_diff_pct": 0,
+          "accepted": {
+            "p0": 20.110000610351562,
+            "p1": 17.15999984741211,
+            "outcome": 0,
+            "noise": 0.18008710366525726,
+            "late_ref": {
+              "nova": 20.190000534057617,
+              "wenxin": 20.190000534057617,
+              "nemotron": 20.190000534057617
+            },
+            "late_outcome": {
+              "nova": 0,
+              "wenxin": 0,
+              "nemotron": 0
+            }
+          }
+        },
+        "1d": {
+          "expected": "up",
+          "ref": 20.110000610351562,
+          "close": 17.15999984741211,
+          "close_at": "2026-12-18T21:00:00Z",
+          "close_final": true,
+          "actual_pct": -14.669,
+          "draw": false,
+          "right": 5,
+          "of": 13,
+          "closest": "stepfun",
+          "p": {
+            "chatgpt": [
+              59,
+              0
+            ],
+            "qwen": [
+              45,
+              0
+            ],
+            "claude": [
+              43,
+              0
+            ],
+            "stepfun": [
+              44,
+              0
+            ],
+            "kimi": [
+              58,
+              0
+            ],
+            "lechat": [
+              48,
+              0
+            ],
+            "mimo": [
+              58,
+              0
+            ],
+            "grok": [
+              56,
+              0
+            ],
+            "nova": [
+              60,
+              0
+            ],
+            "wenxin": [
+              40,
+              0
+            ],
+            "meta": [
+              57,
+              0
+            ],
+            "nemotron": [
+              55,
+              0
+            ],
+            "gemini": [
+              53,
+              0
+            ]
+          },
+          "noise": 0.1801,
+          "cw": 52,
+          "p50": {
+            "zai": [
+              50,
+              0
+            ]
+          },
+          "pall": {
+            "chatgpt": [
+              59,
+              0
+            ],
+            "qwen": [
+              45,
+              0
+            ],
+            "claude": [
+              43,
+              0
+            ],
+            "stepfun": [
+              44,
+              0
+            ],
+            "kimi": [
+              58,
+              0
+            ],
+            "lechat": [
+              48,
+              0
+            ],
+            "mimo": [
+              58,
+              0
+            ],
+            "zai": [
+              50,
+              0
+            ],
+            "grok": [
+              56,
+              0
+            ],
+            "nova": [
+              60,
+              0
+            ],
+            "wenxin": [
+              40,
+              0
+            ],
+            "meta": [
+              57,
+              0
+            ],
+            "nemotron": [
+              55,
+              0
+            ],
+            "gemini": [
+              53,
+              0
+            ]
+          },
+          "late_ref": {
+            "nova": 20.190000534057617,
+            "wenxin": 20.190000534057617,
+            "nemotron": 20.190000534057617
+          }
+        }
+      },
+      {
+        "asset": "GOLD",
+        "minority_right": true,
+        "price_check": {
+          "source2": "cnbc",
+          "status": "ok",
+          "diff_pct": 0,
+          "tol_pct": 0.15,
+          "ref_diff_pct": 0,
+          "accepted": {
+            "p0": 3661.199951171875,
+            "p1": 3669.199951171875,
+            "outcome": 1,
+            "noise": 0.052346688916670873,
+            "late_ref": {
+              "nova": 3657,
+              "wenxin": 3657,
+              "nemotron": 3657
+            },
+            "late_outcome": {
+              "nova": 1,
+              "wenxin": 1,
+              "nemotron": 1
+            }
+          }
+        },
+        "1d": {
+          "expected": "down",
+          "ref": 3661.199951171875,
+          "close": 3669.199951171875,
+          "close_at": "2026-12-18T21:00:00Z",
+          "close_final": true,
+          "actual_pct": 0.219,
+          "draw": false,
+          "right": 3,
+          "of": 14,
+          "closest": "lechat",
+          "p": {
+            "chatgpt": [
+              42,
+              1
+            ],
+            "qwen": [
+              45,
+              1
+            ],
+            "claude": [
+              48,
+              1
+            ],
+            "stepfun": [
+              51,
+              1
+            ],
+            "kimi": [
+              55,
+              1
+            ],
+            "lechat": [
+              48,
+              1
+            ],
+            "mimo": [
+              28,
+              1
+            ],
+            "zai": [
+              38,
+              1
+            ],
+            "grok": [
+              37,
+              1
+            ],
+            "nova": [
+              45,
+              1
+            ],
+            "wenxin": [
+              42,
+              1
+            ],
+            "meta": [
+              40,
+              1
+            ],
+            "nemotron": [
+              58,
+              1
+            ],
+            "gemini": [
+              46,
+              1
+            ]
+          },
+          "noise": 0.0523,
+          "cw": 44,
+          "pall": {
+            "chatgpt": [
+              42,
+              1
+            ],
+            "qwen": [
+              45,
+              1
+            ],
+            "claude": [
+              48,
+              1
+            ],
+            "stepfun": [
+              51,
+              1
+            ],
+            "kimi": [
+              55,
+              1
+            ],
+            "lechat": [
+              48,
+              1
+            ],
+            "mimo": [
+              28,
+              1
+            ],
+            "zai": [
+              38,
+              1
+            ],
+            "grok": [
+              37,
+              1
+            ],
+            "nova": [
+              45,
+              1
+            ],
+            "wenxin": [
+              42,
+              1
+            ],
+            "meta": [
+              40,
+              1
+            ],
+            "nemotron": [
+              58,
+              1
+            ],
+            "gemini": [
+              46,
+              1
+            ]
+          },
+          "late_ref": {
+            "nova": 3657,
+            "wenxin": 3657,
+            "nemotron": 3657
+          }
+        }
+      },
+      {
+        "asset": "WTI",
+        "minority_right": true,
+        "price_check": {
+          "source2": "cnbc",
+          "status": "contract_differs",
+          "accepted": {
+            "p0": 80.72000122070312,
+            "p1": 80.94999694824219,
+            "outcome": 1,
+            "noise": 0.0694320638541485,
+            "late_ref": {
+              "nova": 80.80999755859375,
+              "wenxin": 80.80999755859375,
+              "nemotron": 80.80999755859375
+            },
+            "late_outcome": {
+              "nova": 1,
+              "wenxin": 1,
+              "nemotron": 1
+            }
+          }
+        },
+        "1d": {
+          "expected": "down",
+          "ref": 80.72000122070312,
+          "close": 80.94999694824219,
+          "close_at": "2026-12-18T21:00:00Z",
+          "close_final": true,
+          "actual_pct": 0.285,
+          "draw": false,
+          "right": 3,
+          "of": 14,
+          "closest": "claude",
+          "p": {
+            "chatgpt": [
+              43,
+              1
+            ],
+            "qwen": [
+              45,
+              1
+            ],
+            "claude": [
+              51,
+              1
+            ],
+            "stepfun": [
+              44,
+              1
+            ],
+            "kimi": [
+              58,
+              1
+            ],
+            "lechat": [
+              60,
+              1
+            ],
+            "mimo": [
+              42,
+              1
+            ],
+            "zai": [
+              45,
+              1
+            ],
+            "grok": [
+              44,
+              1
+            ],
+            "nova": [
+              45,
+              1
+            ],
+            "wenxin": [
+              45,
+              1
+            ],
+            "meta": [
+              43,
+              1
+            ],
+            "nemotron": [
+              47,
+              1
+            ],
+            "gemini": [
+              47,
+              1
+            ]
+          },
+          "noise": 0.0694,
+          "cw": 47,
+          "pall": {
+            "chatgpt": [
+              43,
+              1
+            ],
+            "qwen": [
+              45,
+              1
+            ],
+            "claude": [
+              51,
+              1
+            ],
+            "stepfun": [
+              44,
+              1
+            ],
+            "kimi": [
+              58,
+              1
+            ],
+            "lechat": [
+              60,
+              1
+            ],
+            "mimo": [
+              42,
+              1
+            ],
+            "zai": [
+              45,
+              1
+            ],
+            "grok": [
+              44,
+              1
+            ],
+            "nova": [
+              45,
+              1
+            ],
+            "wenxin": [
+              45,
+              1
+            ],
+            "meta": [
+              43,
+              1
+            ],
+            "nemotron": [
+              47,
+              1
+            ],
+            "gemini": [
+              47,
+              1
+            ]
+          },
+          "late_ref": {
+            "nova": 80.80999755859375,
+            "wenxin": 80.80999755859375,
+            "nemotron": 80.80999755859375
+          }
+        }
+      },
+      {
+        "asset": "BRENT",
+        "minority_right": true,
+        "price_check": {
+          "source2": "cnbc",
+          "status": "contract_differs",
+          "accepted": {
+            "p0": 87.88999938964844,
+            "p1": 88.0999984741211,
+            "outcome": 1,
+            "noise": 0.08002564139684763,
+            "late_ref": {
+              "nova": 87.95999908447266,
+              "wenxin": 87.95999908447266,
+              "nemotron": 87.95999908447266
+            },
+            "late_outcome": {
+              "nova": 1,
+              "wenxin": 1,
+              "nemotron": 1
+            }
+          }
+        },
+        "1d": {
+          "expected": "down",
+          "ref": 87.88999938964844,
+          "close": 88.0999984741211,
+          "close_at": "2026-12-18T21:00:00Z",
+          "close_final": true,
+          "actual_pct": 0.239,
+          "draw": false,
+          "right": 4,
+          "of": 14,
+          "closest": "claude",
+          "p": {
+            "chatgpt": [
+              45,
+              1
+            ],
+            "qwen": [
+              45,
+              1
+            ],
+            "claude": [
+              51,
+              1
+            ],
+            "stepfun": [
+              44,
+              1
+            ],
+            "kimi": [
+              58,
+              1
+            ],
+            "lechat": [
+              58,
+              1
+            ],
+            "mimo": [
+              42,
+              1
+            ],
+            "zai": [
+              45,
+              1
+            ],
+            "grok": [
+              43,
+              1
+            ],
+            "nova": [
+              52,
+              1
+            ],
+            "wenxin": [
+              47,
+              1
+            ],
+            "meta": [
+              43,
+              1
+            ],
+            "nemotron": [
+              48,
+              1
+            ],
+            "gemini": [
+              48,
+              1
+            ]
+          },
+          "noise": 0.08,
+          "cw": 47,
+          "pall": {
+            "chatgpt": [
+              45,
+              1
+            ],
+            "qwen": [
+              45,
+              1
+            ],
+            "claude": [
+              51,
+              1
+            ],
+            "stepfun": [
+              44,
+              1
+            ],
+            "kimi": [
+              58,
+              1
+            ],
+            "lechat": [
+              58,
+              1
+            ],
+            "mimo": [
+              42,
+              1
+            ],
+            "zai": [
+              45,
+              1
+            ],
+            "grok": [
+              43,
+              1
+            ],
+            "nova": [
+              52,
+              1
+            ],
+            "wenxin": [
+              47,
+              1
+            ],
+            "meta": [
+              43,
+              1
+            ],
+            "nemotron": [
+              48,
+              1
+            ],
+            "gemini": [
+              48,
+              1
+            ]
+          },
+          "late_ref": {
+            "nova": 87.95999908447266,
+            "wenxin": 87.95999908447266,
+            "nemotron": 87.95999908447266
+          }
+        }
+      },
+      {
+        "asset": "COPPER",
+        "minority_right": true,
+        "price_check": {
+          "source2": "cnbc",
+          "status": "ok",
+          "diff_pct": 0,
+          "tol_pct": 0.2,
+          "ref_diff_pct": 0,
+          "accepted": {
+            "p0": 5.444499969482422,
+            "p1": 5.453499794006348,
+            "outcome": 1,
+            "noise": 0.05671549907987744,
+            "late_ref": {
+              "nova": 5.440999984741211,
+              "wenxin": 5.440999984741211,
+              "nemotron": 5.440999984741211
+            },
+            "late_outcome": {
+              "nova": 1,
+              "wenxin": 1,
+              "nemotron": 1
+            }
+          }
+        },
+        "1d": {
+          "expected": "down",
+          "ref": 5.444499969482422,
+          "close": 5.453499794006348,
+          "close_at": "2026-12-18T21:00:00Z",
+          "close_final": true,
+          "actual_pct": 0.165,
+          "draw": false,
+          "right": 3,
+          "of": 13,
+          "closest": "lechat",
+          "p": {
+            "chatgpt": [
+              45,
+              1
+            ],
+            "qwen": [
+              40,
+              1
+            ],
+            "claude": [
+              49,
+              1
+            ],
+            "stepfun": [
+              55,
+              1
+            ],
+            "kimi": [
+              47,
+              1
+            ],
+            "lechat": [
+              52,
+              1
+            ],
+            "mimo": [
+              44,
+              1
+            ],
+            "grok": [
+              47,
+              1
+            ],
+            "nova": [
+              45,
+              1
+            ],
+            "wenxin": [
+              48,
+              1
+            ],
+            "meta": [
+              48,
+              1
+            ],
+            "nemotron": [
+              56,
+              1
+            ],
+            "gemini": [
+              49,
+              1
+            ]
+          },
+          "noise": 0.0567,
+          "cw": 48,
+          "p50": {
+            "zai": [
+              50,
+              1
+            ]
+          },
+          "pall": {
+            "chatgpt": [
+              45,
+              1
+            ],
+            "qwen": [
+              40,
+              1
+            ],
+            "claude": [
+              49,
+              1
+            ],
+            "stepfun": [
+              55,
+              1
+            ],
+            "kimi": [
+              47,
+              1
+            ],
+            "lechat": [
+              52,
+              1
+            ],
+            "mimo": [
+              44,
+              1
+            ],
+            "zai": [
+              50,
+              1
+            ],
+            "grok": [
+              47,
+              1
+            ],
+            "nova": [
+              45,
+              1
+            ],
+            "wenxin": [
+              48,
+              1
+            ],
+            "meta": [
+              48,
+              1
+            ],
+            "nemotron": [
+              56,
+              1
+            ],
+            "gemini": [
+              49,
+              1
+            ]
+          },
+          "late_ref": {
+            "nova": 5.440999984741211,
+            "wenxin": 5.440999984741211,
+            "nemotron": 5.440999984741211
+          }
+        }
+      },
+      {
+        "asset": "BTC",
+        "all_wrong": true,
+        "price_check": {
+          "source2": "coinbase",
+          "status": "ok",
+          "diff_pct": -0.0199,
+          "tol_pct": 0.2,
+          "ref_diff_pct": -0.0017,
+          "accepted": {
+            "p0": 43968.01953125,
+            "p1": 45600.3984375,
+            "outcome": 1,
+            "noise": 0.12612831773570116,
+            "late_ref": {
+              "chatgpt": 43968.01953125,
+              "qwen": 43968.01953125,
+              "claude": 43968.01953125,
+              "stepfun": 43968.01953125,
+              "kimi": 43968.01953125,
+              "lechat": 43968.01953125,
+              "mimo": 43968.01953125,
+              "zai": 43968.01953125,
+              "grok": 43968.01953125,
+              "nova": 44262.578125,
+              "wenxin": 44262.578125,
+              "meta": 44116.25,
+              "nemotron": 44262.578125,
+              "gemini": 44190.21875
+            },
+            "late_outcome": {
+              "chatgpt": 1,
+              "qwen": 1,
+              "claude": 1,
+              "stepfun": 1,
+              "kimi": 1,
+              "lechat": 1,
+              "mimo": 1,
+              "zai": 1,
+              "grok": 1,
+              "nova": 1,
+              "wenxin": 1,
+              "meta": 1,
+              "nemotron": 1,
+              "gemini": 1
+            }
+          }
+        },
+        "1d": {
+          "expected": null,
+          "ref": 43968.01953125,
+          "close": 45600.3984375,
+          "close_at": "2026-12-18T21:00:00Z",
+          "close_final": true,
+          "actual_pct": 3.713,
+          "draw": false,
+          "right": 0,
+          "of": 13,
+          "closest": "gemini",
+          "p": {
+            "chatgpt": [
+              43,
+              1
+            ],
+            "qwen": [
+              40,
+              1
+            ],
+            "claude": [
+              48,
+              1
+            ],
+            "kimi": [
+              40,
+              1
+            ],
+            "lechat": [
+              45,
+              1
+            ],
+            "mimo": [
+              40,
+              1
+            ],
+            "zai": [
+              40,
+              1
+            ],
+            "grok": [
+              40,
+              1
+            ],
+            "nova": [
+              40,
+              1
+            ],
+            "wenxin": [
+              38,
+              1
+            ],
+            "meta": [
+              38,
+              1
+            ],
+            "nemotron": [
+              40,
+              1
+            ],
+            "gemini": [
+              46,
+              1
+            ]
+          },
+          "noise": 0.1261,
+          "cw": null,
+          "p50": {
+            "stepfun": [
+              50,
+              1
+            ]
+          },
+          "pall": {
+            "chatgpt": [
+              43,
+              1
+            ],
+            "qwen": [
+              40,
+              1
+            ],
+            "claude": [
+              48,
+              1
+            ],
+            "stepfun": [
+              50,
+              1
+            ],
+            "kimi": [
+              40,
+              1
+            ],
+            "lechat": [
+              45,
+              1
+            ],
+            "mimo": [
+              40,
+              1
+            ],
+            "zai": [
+              40,
+              1
+            ],
+            "grok": [
+              40,
+              1
+            ],
+            "nova": [
+              40,
+              1
+            ],
+            "wenxin": [
+              38,
+              1
+            ],
+            "meta": [
+              38,
+              1
+            ],
+            "nemotron": [
+              40,
+              1
+            ],
+            "gemini": [
+              46,
+              1
+            ]
+          },
+          "late_ref": {
+            "chatgpt": 43968.01953125,
+            "qwen": 43968.01953125,
+            "claude": 43968.01953125,
+            "stepfun": 43968.01953125,
+            "kimi": 43968.01953125,
+            "lechat": 43968.01953125,
+            "mimo": 43968.01953125,
+            "zai": 43968.01953125,
+            "grok": 43968.01953125,
+            "nova": 44262.578125,
+            "wenxin": 44262.578125,
+            "meta": 44116.25,
+            "nemotron": 44262.578125,
+            "gemini": 44190.21875
+          }
+        }
+      }
+    ],
+    "portfolio_changes": [
+      {
+        "seat": "claude",
+        "asset": "SOX",
+        "from": "hold",
+        "to": "trim",
+        "w_from_pct": 5.4,
+        "w_to_pct": 0.4
+      },
+      {
+        "seat": "stepfun",
+        "asset": "VIX",
+        "from": "sell",
+        "to": "trim",
+        "w_from_pct": -15.5,
+        "w_to_pct": -20.5
+      },
+      {
+        "seat": "kimi",
+        "asset": "SPX",
+        "from": "hold",
+        "to": "trim",
+        "w_from_pct": 9.9,
+        "w_to_pct": 4.9
+      },
+      {
+        "seat": "kimi",
+        "asset": "NDX",
+        "from": "buy_dips",
+        "to": "trim",
+        "w_from_pct": 10.2,
+        "w_to_pct": 5.2
+      },
+      {
+        "seat": "kimi",
+        "asset": "SOX",
+        "from": "buy_dips",
+        "to": "trim",
+        "w_from_pct": 10.8,
+        "w_to_pct": 5.8
+      },
+      {
+        "seat": "kimi",
+        "asset": "VIX",
+        "from": "trim",
+        "to": "buy_dips",
+        "w_from_pct": -20.5,
+        "w_to_pct": -10.5
+      },
+      {
+        "seat": "lechat",
+        "asset": "VIX",
+        "from": "sell",
+        "to": "hold",
+        "w_from_pct": -15.1,
+        "w_to_pct": -10.1
+      },
+      {
+        "seat": "lechat",
+        "asset": "GOLD",
+        "from": "buy_dips",
+        "to": "buy_dips",
+        "w_from_pct": 9.6,
+        "w_to_pct": 4.6
+      },
+      {
+        "seat": "lechat",
+        "asset": "WTI",
+        "from": "buy_dips",
+        "to": "buy_strong",
+        "w_from_pct": 0,
+        "w_to_pct": 10
+      },
+      {
+        "seat": "lechat",
+        "asset": "BRENT",
+        "from": "buy_dips",
+        "to": "buy_strong",
+        "w_from_pct": 0,
+        "w_to_pct": 10
+      },
+      {
+        "seat": "mimo",
+        "asset": "VIX",
+        "from": "buy_dips",
+        "to": "buy_dips",
+        "w_from_pct": -4.4,
+        "w_to_pct": 0
+      },
+      {
+        "seat": "zai",
+        "asset": "VIX",
+        "from": "trim",
+        "to": "hold",
+        "w_from_pct": -25.8,
+        "w_to_pct": -20.8
+      },
+      {
+        "seat": "grok",
+        "asset": "VIX",
+        "from": "trim",
+        "to": "hold",
+        "w_from_pct": -20.7,
+        "w_to_pct": -15.7
+      },
+      {
+        "seat": "nova",
+        "asset": "NDX",
+        "from": "buy_dips",
+        "to": "buy_strong",
+        "w_from_pct": 16,
+        "w_to_pct": 16.1,
+        "after_answer": "2026-12-18T14:32:00Z"
+      },
+      {
+        "seat": "nova",
+        "asset": "US10Y",
+        "from": "buy_strong",
+        "to": "trim",
+        "w_from_pct": 6.1,
+        "w_to_pct": 1.1,
+        "after_answer": "2026-12-18T14:32:00Z"
+      },
+      {
+        "seat": "nova",
+        "asset": "VIX",
+        "from": "buy_strong",
+        "to": "buy_dips",
+        "w_from_pct": 0,
+        "w_to_pct": 5,
+        "after_answer": "2026-12-18T14:32:00Z"
+      },
+      {
+        "seat": "wenxin",
+        "asset": "VIX",
+        "from": "trim",
+        "to": "sell",
+        "w_from_pct": -20.6,
+        "w_to_pct": -21,
+        "after_answer": "2026-12-18T14:32:00Z"
+      },
+      {
+        "seat": "wenxin",
+        "asset": "BTC",
+        "from": "buy_dips",
+        "to": "sell",
+        "w_from_pct": 0.4,
+        "w_to_pct": 0,
+        "after_answer": "2026-12-18T14:32:00Z"
+      },
+      {
+        "seat": "meta",
+        "asset": "GOLD",
+        "from": "hold",
+        "to": "trim",
+        "w_from_pct": 5,
+        "w_to_pct": 0
+      },
+      {
+        "seat": "gemini",
+        "asset": "VIX",
+        "from": "trim",
+        "to": "hold",
+        "w_from_pct": -0.6,
+        "w_to_pct": 0
+      },
+      {
+        "seat": "_poly",
+        "asset": "NDX",
+        "from": "hold",
+        "to": "trim",
+        "w_from_pct": 5.1,
+        "w_to_pct": 0.1
+      },
+      {
+        "seat": "_poly",
+        "asset": "SOX",
+        "from": "hold",
+        "to": "trim",
+        "w_from_pct": 5.3,
+        "w_to_pct": 0.3
+      }
+    ]
+  },
   "context": {
     "futures": {
       "ES": -0.176,
