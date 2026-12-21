@@ -2,11 +2,11 @@
   "schema": 1,
   "kind": "council-league",
   "lang": "en",
-  "generated_at": "2026-12-19T18:52:42Z",
+  "generated_at": "2026-12-21T18:54:59Z",
   "notice": "These results are based on simulated or hypothetical performance results that have certain inherent limitations. Unlike the results shown in an actual performance record, these results do not represent actual trading. Also, because these trades have not actually been executed, these results may have under-or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated or hypothetical trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to these being shown.",
   "resolved_n": 467,
   "need": 30,
-  "days_collected": 65,
+  "days_collected": 67,
   "first_day": "2026-10-16",
   "history": "collecting history: 30 of 30 resolved forecasts",
   "benchmarks": {
@@ -22279,26 +22279,26 @@
       {
         "seat": "wenxin",
         "name": "Wenxin (文心, Baidu; ERNIE)",
-        "n": 291,
-        "nb": 305,
-        "dir_pct": 57.7,
-        "brier": 0.248
+        "n": 303,
+        "nb": 317,
+        "dir_pct": 58.7,
+        "brier": 0.2461
       },
       {
         "seat": "chatgpt",
         "name": "ChatGPT",
-        "n": 423,
-        "nb": 424,
-        "dir_pct": 55.6,
-        "brier": 0.2481
+        "n": 435,
+        "nb": 436,
+        "dir_pct": 54.9,
+        "brier": 0.2486
       },
       {
         "seat": "grok",
         "name": "Grok",
-        "n": 433,
-        "nb": 446,
-        "dir_pct": 52.4,
-        "brier": 0.2494
+        "n": 445,
+        "nb": 458,
+        "dir_pct": 52.1,
+        "brier": 0.2499
       },
       {
         "seat": "deepseek",
@@ -22317,6 +22317,14 @@
         "brier": 0.2506
       },
       {
+        "seat": "stepfun",
+        "name": "Step 5 Preview",
+        "n": 373,
+        "nb": 410,
+        "dir_pct": 50.9,
+        "brier": 0.2524
+      },
+      {
         "seat": "claude",
         "name": "Claude",
         "n": 407,
@@ -22325,68 +22333,60 @@
         "brier": 0.2535
       },
       {
-        "seat": "stepfun",
-        "name": "Step 5 Preview",
-        "n": 363,
-        "nb": 398,
-        "dir_pct": 50.1,
-        "brier": 0.2538
-      },
-      {
         "seat": "gemini",
         "name": "Gemini",
-        "n": 431,
-        "nb": 435,
-        "dir_pct": 51,
-        "brier": 0.2554
-      },
-      {
-        "seat": "zai",
-        "name": "Z.ai",
-        "n": 356,
-        "nb": 368,
-        "dir_pct": 45.8,
-        "brier": 0.2603
-      },
-      {
-        "seat": "kimi",
-        "name": "Kimi",
-        "n": 390,
-        "nb": 405,
-        "dir_pct": 41,
-        "brier": 0.2666
+        "n": 443,
+        "nb": 447,
+        "dir_pct": 51.2,
+        "brier": 0.2549
       },
       {
         "seat": "lechat",
         "name": "Mistral",
-        "n": 54,
-        "nb": 57,
-        "dir_pct": 38.9,
-        "brier": 0.2675
+        "n": 65,
+        "nb": 69,
+        "dir_pct": 46.2,
+        "brier": 0.2589
+      },
+      {
+        "seat": "zai",
+        "name": "Z.ai",
+        "n": 368,
+        "nb": 380,
+        "dir_pct": 46.7,
+        "brier": 0.2595
+      },
+      {
+        "seat": "kimi",
+        "name": "Kimi",
+        "n": 402,
+        "nb": 417,
+        "dir_pct": 41.3,
+        "brier": 0.2663
       },
       {
         "seat": "nemotron",
         "name": "Nemotron + Mercury (поиск)",
-        "n": 333,
-        "nb": 389,
-        "dir_pct": 42.9,
-        "brier": 0.2695
+        "n": 344,
+        "nb": 401,
+        "dir_pct": 43,
+        "brier": 0.2694
       },
       {
         "seat": "qwen",
         "name": "Qwen",
-        "n": 345,
-        "nb": 370,
-        "dir_pct": 47.8,
-        "brier": 0.2713
+        "n": 357,
+        "nb": 382,
+        "dir_pct": 48.5,
+        "brier": 0.2699
       },
       {
         "seat": "nova",
         "name": "Amazon Nova",
-        "n": 313,
-        "nb": 369,
-        "dir_pct": 43.8,
-        "brier": 0.2868
+        "n": 323,
+        "nb": 381,
+        "dir_pct": 43.7,
+        "brier": 0.2867
       }
     ],
     "1m": [
@@ -22506,10 +22506,10 @@
   },
   "lines_hit": {
     "chatgpt": {
-      "t": 656,
-      "tn": 1011,
-      "i": 304,
-      "in": 1214
+      "t": 668,
+      "tn": 1023,
+      "i": 309,
+      "in": 1226
     },
     "claude": {
       "t": 639,
@@ -22524,22 +22524,22 @@
       "in": 1020
     },
     "gemini": {
-      "t": 550,
-      "tn": 1035,
-      "i": 579,
-      "in": 1221
+      "t": 559,
+      "tn": 1047,
+      "i": 585,
+      "in": 1233
     },
     "grok": {
-      "t": 603,
-      "tn": 1083,
-      "i": 372,
-      "in": 1224
+      "t": 612,
+      "tn": 1095,
+      "i": 377,
+      "in": 1236
     },
     "kimi": {
-      "t": 396,
-      "tn": 882,
-      "i": 453,
-      "in": 1092
+      "t": 401,
+      "tn": 891,
+      "i": 458,
+      "in": 1104
     },
     "mimo": {
       "t": 443,
@@ -22554,46 +22554,46 @@
       "in": 1048
     },
     "stepfun": {
-      "t": 463,
-      "tn": 847,
-      "i": 458,
-      "in": 1060
+      "t": 471,
+      "tn": 856,
+      "i": 461,
+      "in": 1070
     },
     "wenxin": {
-      "t": 305,
-      "tn": 599,
-      "i": 433,
-      "in": 832
+      "t": 317,
+      "tn": 611,
+      "i": 442,
+      "in": 844
     },
     "zai": {
-      "t": 498,
-      "tn": 906,
-      "i": 426,
-      "in": 1037
+      "t": 508,
+      "tn": 918,
+      "i": 430,
+      "in": 1049
     },
     "nemotron": {
-      "t": 341,
-      "tn": 729,
-      "i": 551,
-      "in": 934
+      "t": 345,
+      "tn": 737,
+      "i": 560,
+      "in": 945
     },
     "qwen": {
-      "t": 333,
-      "tn": 756,
-      "i": 471,
-      "in": 946
+      "t": 340,
+      "tn": 768,
+      "i": 476,
+      "in": 958
     },
     "nova": {
-      "t": 246,
-      "tn": 748,
-      "i": 467,
-      "in": 868
+      "t": 254,
+      "tn": 758,
+      "i": 472,
+      "in": 878
     },
     "lechat": {
-      "t": 30,
-      "tn": 120,
-      "i": 64,
-      "in": 157
+      "t": 38,
+      "tn": 131,
+      "i": 66,
+      "in": 168
     }
   },
   "usa_cn": {
@@ -22609,6 +22609,6 @@
     }
   },
   "url": "https://top.polyhelper.ai/ai-markets/",
-  "snapshot_id": "a7bdf1f9532fe726f86b54d546b165d60e51eb79b55ba7682ba62d7b58ea63e5",
-  "snapshot_run": "2026-12-19-btc"
+  "snapshot_id": "a82a32582257cc4cb54fb075f29e3483940fcabac63c3144489e0e50c22b3750",
+  "snapshot_run": "2026-12-21-am"
 }
