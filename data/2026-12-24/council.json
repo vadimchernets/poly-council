@@ -2,16 +2,16 @@
   "schema": 1,
   "kind": "council",
   "lang": "en",
-  "generated_at": "2026-12-24T21:21:11Z",
+  "generated_at": "2026-12-25T13:21:37Z",
   "issue": "2026-12-24",
   "run_id": "2026-12-24-am",
   "tz": "America/New_York",
-  "next_at": "2026-12-25T11:40:00Z",
+  "next_at": "2026-12-26T14:12:00Z",
   "next_issue": {
-    "kind": "weekday",
-    "label": "the weekday issue: 12 markets"
+    "kind": "btc_weekend",
+    "label": "the weekend issue: Bitcoin"
   },
-  "status": "morning",
+  "status": "scored",
   "pinned": true,
   "cut": false,
   "gate": {
@@ -31,7 +31,7 @@
     "k": 9,
     "n": 15,
     "sealed_by": "2026-12-24T19:00:02Z",
-    "first_shown_at": null,
+    "first_shown_at": "2026-12-24T21:32:12Z",
     "changes": {}
   },
   "modes_note": "Each model is listed with the mode named next to it; the model and mode of each day’s answer are sealed with the answer in the book: Qwen3.8-Max — Max + search; Grok 4.7 — reasoning_effort: xhigh · web search; GLM-5.3 — no web search; Claude Opus 5.5 — effort: max · web search; Kimi K3 — reasoning_effort: max · web search; GPT-6 — no web search; Gemini 4 Argon — no web search; Amazon Nova — no web search; Muse Spark 1.3 — no web search.",
@@ -119,7 +119,7 @@
   ],
   "free_asset": "SOX",
   "quotes": {
-    "as_of": "2026-12-24T21:20:56Z",
+    "as_of": "2026-12-25T13:20:34Z",
     "delay_min": 15,
     "source": "yahoo|kraken",
     "live_url": "https://polyhelper-trends-votes.vadymchernets.workers.dev/quotes"
@@ -160,7 +160,7 @@
         "price": 7430.93,
         "chg_day_pct": 0.711,
         "chg_since_seal_pct": 0.711,
-        "at": "2026-12-24T18:41:06Z",
+        "at": "2026-12-24T21:00:00Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -2041,10 +2041,10 @@
         "source": "yahoo"
       },
       "now": {
-        "price": 50539.15,
-        "chg_day_pct": 0.864,
-        "chg_since_seal_pct": 0.864,
-        "at": "2026-12-24T18:50:51Z",
+        "price": 50539.1,
+        "chg_day_pct": 0.863,
+        "chg_since_seal_pct": 0.863,
+        "at": "2026-12-24T21:00:00Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -4568,8 +4568,7 @@
               "own_view": "Near-term upside in yields is real, but 5%+ levels already price much of the hawkish path into early 2027.",
               "risk": "A sharp growth scare or geopolitical de-escalation pulls yields swiftly back under 4.80%.",
               "sources": [
-                "https://www.morningstar.com/economy/interest-rate-hikes-cuts-or-pause-what-expect-fed-2027",
-                "https://kalshi.com/markets/kxgoldthreshold/gold-daily-thresholds/kxgoldthreshold-24dec26"
+                "https://www.morningstar.com/economy/interest-rate-hikes-cuts-or-pause-what-expect-fed-2027"
               ],
               "rumor": false,
               "changed": null,
@@ -4865,7 +4864,7 @@
         "price": 106.064,
         "chg_day_pct": -0.283,
         "chg_since_seal_pct": -0.204,
-        "at": "2026-12-24T21:10:53Z",
+        "at": "2026-12-24T23:04:34Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -5802,7 +5801,7 @@
         "price": 14.82,
         "chg_day_pct": -5.485,
         "chg_since_seal_pct": -5,
-        "at": "2026-12-24T18:15:00Z",
+        "at": "2026-12-24T21:15:00Z",
         "stale": false,
         "source": "yahoo",
         "delay_min": 15
@@ -7394,9 +7393,7 @@
               "reason": "Gold rebounded 1.19% to $3,661.50 as inflation and geopolitical risks stayed in focus, even after a modest weekly pullback. Positive carry pressure from 5% yields limits immediate vertical upside.",
               "own_view": "Gold remains a core portfolio ballast because sovereign-debt and geopolitical hedges are hard to replicate.",
               "risk": "Aggressive Fed tightening pushes real yields higher and caps rallies.",
-              "sources": [
-                "https://kalshi.com/markets/kxgoldthreshold/gold-daily-thresholds/kxgoldthreshold-24dec26"
-              ],
+              "sources": [],
               "rumor": false,
               "changed": null,
               "why_changed": null,
@@ -8338,8 +8335,7 @@
               "own_view": "Risk-reward favors staying underweight or hedged rather than chasing geopolitical spikes.",
               "risk": "Supply disruptions in key transit corridors trigger an abrupt spike.",
               "sources": [
-                "https://www.carbonbrief.org/china-briefing-10-december-2026-2025-oil-peak-diversifyeu-launched-corsia-participation-confirmed",
-                "https://kalshi.com/markets/kxgoldthreshold/gold-daily-thresholds/kxgoldthreshold-24dec26"
+                "https://www.carbonbrief.org/china-briefing-10-december-2026-2025-oil-peak-diversifyeu-launched-corsia-participation-confirmed"
               ],
               "rumor": false,
               "changed": null,
@@ -10520,10 +10516,10 @@
         "source": "kraken"
       },
       "now": {
-        "price": 48399.4,
-        "chg_day_pct": 3.176,
-        "chg_since_seal_pct": 0.282,
-        "at": "2026-12-24T21:20:56Z",
+        "price": 49574,
+        "chg_day_pct": 2.154,
+        "chg_since_seal_pct": 2.716,
+        "at": "2026-12-25T13:20:34Z",
         "stale": false,
         "source": "kraken",
         "delay_min": 0
@@ -11439,7 +11435,7 @@
     }
   ],
   "evening": {
-    "at": "2026-12-24T18:34:15Z",
+    "at": "2026-12-24T22:31:42Z",
     "rows": [
       {
         "asset": "SPX",
