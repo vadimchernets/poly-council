@@ -2,11 +2,11 @@
   "schema": 1,
   "kind": "council-league",
   "lang": "en",
-  "generated_at": "2026-12-25T13:21:51Z",
+  "generated_at": "2026-12-26T21:26:17Z",
   "notice": "These results are based on simulated or hypothetical performance results that have certain inherent limitations. Unlike the results shown in an actual performance record, these results do not represent actual trading. Also, because these trades have not actually been executed, these results may have under-or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated or hypothetical trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to these being shown.",
   "resolved_n": 506,
   "need": 30,
-  "days_collected": 70,
+  "days_collected": 72,
   "first_day": "2026-10-16",
   "history": "collecting history: 30 of 30 resolved forecasts",
   "benchmarks": {
@@ -22628,26 +22628,34 @@
       {
         "seat": "wenxin",
         "name": "Wenxin (文心, Baidu; ERNIE)",
-        "n": 326,
-        "nb": 340,
+        "n": 336,
+        "nb": 350,
         "dir_pct": 59.8,
-        "brier": 0.245
+        "brier": 0.2454
       },
       {
         "seat": "meta",
         "name": "Meta AI",
-        "n": 368,
-        "nb": 376,
-        "dir_pct": 58.2,
-        "brier": 0.2452
+        "n": 377,
+        "nb": 386,
+        "dir_pct": 57.8,
+        "brier": 0.2456
       },
       {
         "seat": "chatgpt",
         "name": "ChatGPT",
-        "n": 459,
-        "nb": 460,
-        "dir_pct": 55.3,
-        "brier": 0.2483
+        "n": 469,
+        "nb": 470,
+        "dir_pct": 55.2,
+        "brier": 0.2485
+      },
+      {
+        "seat": "grok",
+        "name": "Grok",
+        "n": 477,
+        "nb": 491,
+        "dir_pct": 52.6,
+        "brier": 0.25
       },
       {
         "seat": "deepseek",
@@ -22660,108 +22668,92 @@
       {
         "seat": "mimo",
         "name": "MiMo (Xiaomi)",
-        "n": 381,
-        "nb": 400,
-        "dir_pct": 51.7,
-        "brier": 0.2504
-      },
-      {
-        "seat": "grok",
-        "name": "Grok",
-        "n": 467,
-        "nb": 481,
-        "dir_pct": 52.5,
-        "brier": 0.2505
+        "n": 391,
+        "nb": 410,
+        "dir_pct": 51.4,
+        "brier": 0.2503
       },
       {
         "seat": "stepfun",
         "name": "Step 5 Preview",
-        "n": 395,
-        "nb": 434,
-        "dir_pct": 51.4,
-        "brier": 0.2519
+        "n": 405,
+        "nb": 444,
+        "dir_pct": 52.1,
+        "brier": 0.2513
       },
       {
         "seat": "claude",
         "name": "Claude",
-        "n": 429,
-        "nb": 470,
-        "dir_pct": 45.5,
-        "brier": 0.2534
+        "n": 439,
+        "nb": 480,
+        "dir_pct": 45.8,
+        "brier": 0.2526
       },
       {
         "seat": "lechat",
         "name": "Mistral",
-        "n": 86,
-        "nb": 92,
-        "dir_pct": 52.3,
-        "brier": 0.2538
+        "n": 96,
+        "nb": 102,
+        "dir_pct": 53.1,
+        "brier": 0.2526
       },
       {
         "seat": "gemini",
         "name": "Gemini",
-        "n": 466,
-        "nb": 470,
-        "dir_pct": 51.1,
-        "brier": 0.2552
+        "n": 476,
+        "nb": 480,
+        "dir_pct": 51.5,
+        "brier": 0.2549
       },
       {
         "seat": "zai",
         "name": "Z.ai",
-        "n": 389,
-        "nb": 404,
-        "dir_pct": 46.5,
-        "brier": 0.2596
+        "n": 398,
+        "nb": 414,
+        "dir_pct": 47,
+        "brier": 0.2592
       },
       {
         "seat": "kimi",
         "name": "Kimi",
-        "n": 422,
-        "nb": 441,
-        "dir_pct": 41.9,
-        "brier": 0.2657
+        "n": 432,
+        "nb": 451,
+        "dir_pct": 42.4,
+        "brier": 0.2653
       },
       {
         "seat": "nemotron",
         "name": "Nemotron + Mercury (поиск)",
-        "n": 363,
-        "nb": 424,
-        "dir_pct": 42.7,
-        "brier": 0.2701
+        "n": 373,
+        "nb": 434,
+        "dir_pct": 43.2,
+        "brier": 0.27
       },
       {
         "seat": "qwen",
         "name": "Qwen",
-        "n": 380,
-        "nb": 405,
-        "dir_pct": 48.2,
-        "brier": 0.2709
+        "n": 389,
+        "nb": 415,
+        "dir_pct": 47.6,
+        "brier": 0.2718
       },
       {
         "seat": "nova",
         "name": "Amazon Nova",
-        "n": 343,
-        "nb": 404,
-        "dir_pct": 43.7,
-        "brier": 0.2861
+        "n": 353,
+        "nb": 414,
+        "dir_pct": 43.9,
+        "brier": 0.2853
       }
     ],
     "1m": [
       {
         "seat": "stepfun",
         "name": "Step 5 Preview",
-        "n": 260,
-        "nb": 272,
+        "n": 270,
+        "nb": 283,
         "dir_pct": 61.5,
-        "brier": 0.2324
-      },
-      {
-        "seat": "meta",
-        "name": "Meta AI",
-        "n": 290,
-        "nb": 292,
-        "dir_pct": 57.9,
-        "brier": 0.2376
+        "brier": 0.2339
       },
       {
         "seat": "zai",
@@ -22772,44 +22764,52 @@
         "brier": 0.238
       },
       {
-        "seat": "wenxin",
-        "name": "Wenxin (文心, Baidu; ERNIE)",
-        "n": 215,
-        "nb": 227,
-        "dir_pct": 55.3,
-        "brier": 0.2442
+        "seat": "meta",
+        "name": "Meta AI",
+        "n": 301,
+        "nb": 303,
+        "dir_pct": 57.8,
+        "brier": 0.2394
       },
       {
         "seat": "mimo",
         "name": "MiMo (Xiaomi)",
-        "n": 298,
-        "nb": 308,
-        "dir_pct": 54.4,
-        "brier": 0.2444
+        "n": 308,
+        "nb": 319,
+        "dir_pct": 54.5,
+        "brier": 0.2446
+      },
+      {
+        "seat": "wenxin",
+        "name": "Wenxin (文心, Baidu; ERNIE)",
+        "n": 226,
+        "nb": 238,
+        "dir_pct": 54.9,
+        "brier": 0.2447
       },
       {
         "seat": "chatgpt",
         "name": "ChatGPT",
-        "n": 282,
-        "nb": 284,
-        "dir_pct": 50.7,
-        "brier": 0.2478
-      },
-      {
-        "seat": "kimi",
-        "name": "Kimi",
-        "n": 265,
-        "nb": 272,
-        "dir_pct": 50.9,
-        "brier": 0.2505
+        "n": 293,
+        "nb": 295,
+        "dir_pct": 51.2,
+        "brier": 0.2472
       },
       {
         "seat": "grok",
         "name": "Grok",
-        "n": 288,
-        "nb": 308,
-        "dir_pct": 46.9,
-        "brier": 0.251
+        "n": 295,
+        "nb": 319,
+        "dir_pct": 47.8,
+        "brier": 0.2499
+      },
+      {
+        "seat": "kimi",
+        "name": "Kimi",
+        "n": 275,
+        "nb": 283,
+        "dir_pct": 51.6,
+        "brier": 0.2499
       },
       {
         "seat": "deepseek",
@@ -22822,57 +22822,57 @@
       {
         "seat": "claude",
         "name": "Claude",
-        "n": 297,
-        "nb": 308,
-        "dir_pct": 37.7,
-        "brier": 0.2633
-      },
-      {
-        "seat": "qwen",
-        "name": "Qwen",
-        "n": 225,
-        "nb": 239,
-        "dir_pct": 46.2,
-        "brier": 0.269
+        "n": 307,
+        "nb": 319,
+        "dir_pct": 38.8,
+        "brier": 0.262
       },
       {
         "seat": "gemini",
         "name": "Gemini",
-        "n": 293,
-        "nb": 295,
-        "dir_pct": 45.1,
-        "brier": 0.2728
+        "n": 304,
+        "nb": 306,
+        "dir_pct": 46.7,
+        "brier": 0.2695
+      },
+      {
+        "seat": "qwen",
+        "name": "Qwen",
+        "n": 236,
+        "nb": 250,
+        "dir_pct": 45.8,
+        "brier": 0.2714
       },
       {
         "seat": "nemotron",
         "name": "Nemotron + Mercury (поиск)",
-        "n": 214,
-        "nb": 250,
-        "dir_pct": 30.8,
-        "brier": 0.2881
+        "n": 225,
+        "nb": 261,
+        "dir_pct": 32.4,
+        "brier": 0.286
       },
       {
         "seat": "nova",
         "name": "Amazon Nova",
-        "n": 161,
-        "nb": 226,
-        "dir_pct": 36,
-        "brier": 0.2953
+        "n": 170,
+        "nb": 237,
+        "dir_pct": 37.6,
+        "brier": 0.2921
       }
     ]
   },
   "lines_hit": {
     "chatgpt": {
-      "t": 725,
-      "tn": 1110,
-      "i": 327,
-      "in": 1333
+      "t": 742,
+      "tn": 1134,
+      "i": 334,
+      "in": 1357
     },
     "claude": {
-      "t": 701,
-      "tn": 1048,
-      "i": 576,
-      "in": 1244
+      "t": 717,
+      "tn": 1070,
+      "i": 582,
+      "in": 1267
     },
     "deepseek": {
       "t": 448,
@@ -22881,76 +22881,76 @@
       "in": 1076
     },
     "gemini": {
-      "t": 603,
-      "tn": 1117,
-      "i": 621,
-      "in": 1316
+      "t": 620,
+      "tn": 1139,
+      "i": 628,
+      "in": 1340
     },
     "grok": {
-      "t": 657,
-      "tn": 1192,
-      "i": 397,
-      "in": 1341
+      "t": 667,
+      "tn": 1209,
+      "i": 399,
+      "in": 1360
     },
     "kimi": {
-      "t": 444,
-      "tn": 972,
-      "i": 486,
-      "in": 1204
+      "t": 457,
+      "tn": 993,
+      "i": 488,
+      "in": 1227
     },
     "mimo": {
-      "t": 477,
-      "tn": 957,
-      "i": 538,
-      "in": 1152
+      "t": 485,
+      "tn": 974,
+      "i": 548,
+      "in": 1175
     },
     "meta": {
-      "t": 567,
-      "tn": 951,
-      "i": 329,
-      "in": 1120
+      "t": 576,
+      "tn": 974,
+      "i": 336,
+      "in": 1143
     },
     "stepfun": {
-      "t": 512,
-      "tn": 943,
-      "i": 493,
-      "in": 1164
+      "t": 522,
+      "tn": 962,
+      "i": 500,
+      "in": 1187
     },
     "wenxin": {
-      "t": 347,
-      "tn": 665,
-      "i": 454,
-      "in": 903
+      "t": 361,
+      "tn": 683,
+      "i": 459,
+      "in": 927
     },
     "zai": {
-      "t": 557,
-      "tn": 1004,
-      "i": 466,
-      "in": 1152
+      "t": 562,
+      "tn": 1015,
+      "i": 468,
+      "in": 1163
     },
     "nemotron": {
-      "t": 370,
-      "tn": 780,
-      "i": 598,
-      "in": 997
+      "t": 382,
+      "tn": 803,
+      "i": 607,
+      "in": 1021
     },
     "qwen": {
-      "t": 379,
-      "tn": 847,
-      "i": 513,
-      "in": 1047
+      "t": 384,
+      "tn": 868,
+      "i": 528,
+      "in": 1070
     },
     "nova": {
-      "t": 276,
-      "tn": 821,
-      "i": 498,
-      "in": 956
+      "t": 285,
+      "tn": 840,
+      "i": 506,
+      "in": 977
     },
     "lechat": {
-      "t": 54,
-      "tn": 171,
-      "i": 72,
-      "in": 213
+      "t": 59,
+      "tn": 182,
+      "i": 74,
+      "in": 225
     }
   },
   "usa_cn": {
@@ -22966,6 +22966,6 @@
     }
   },
   "url": "https://top.polyhelper.ai/ai-markets/",
-  "snapshot_id": "f2868186de2bf102ac5c611afaac5ce762b136d90a31f9fe6d284d2ca606501b",
-  "snapshot_run": "2026-12-25-am"
+  "snapshot_id": "783b5ec4c7c8c57977ccc42505523d577c13f78e9d9f499812b27b9bbdfc42fc",
+  "snapshot_run": "2026-12-26-btc"
 }
